@@ -1,72 +1,147 @@
-siammahfuz.github.io
-Welcome to my personal portfolio website, a digital space where I showcase my skills, projects, experience, and passion for technology. This site is designed to provide a clear, modern, and professional representation of my work as a Software Tester, Programmer, UI/UX Designer, Web/App Developer, and more.
+# SIAM — Portfolio of Md. Mahfuzur Rahman Siam
 
-📌 About This Site
-This portfolio is built and maintained by Md Mahfuzur Rahman Siam. It serves as both a résumé and a portfolio, giving visitors an insight into my background, technical expertise, and the various projects I’ve contributed to.
+A fast, accessible, fully static personal portfolio for **Md. Mahfuzur Rahman Siam** — researcher, software engineer, entrepreneur and creative professional.
 
-Here, you’ll find:
+> Engineering Ideas. Building Technology. Creating Impact.
 
-An overview of who I am and what I do
+**Live:** <https://siammahfuz.github.io/>
 
-A curated list of personal and collaborative projects
+---
 
-A breakdown of my technical skills and experience
+## What this site is
 
-A downloadable résumé/CV
+A multi-page editorial portfolio built with plain HTML5, CSS3 and JavaScript on top of Bootstrap 5 (vendored locally). Content lives in JSON files and a small Node build script assembles every page, so there is no PHP, database or runtime framework in production.
 
-Contact information for professional inquiries
+The site is designed to work in three places at once:
 
-🛠️ Built With
-HTML5 & CSS3 – Clean and responsive design
+| Environment | How it runs |
+| --- | --- |
+| WAMP / Apache | Serves the generated HTML at the project root |
+| Local Node preview | `npm run dev` or `npm run preview` |
+| GitHub Pages | GitHub Actions builds and deploys the `dist/` artifact |
 
-JavaScript – Interactive elements and dynamic features
+## Pages
 
-Bootstrap / Tailwind – For layout and styling (depending on version)
+`index`, `about`, `ventures`, `projects`, `research`, `education`, `experience`, `awards`, `certificates`, `skills`, `portfolio`, `photography`, `blog` (Field Notes), `contact`, `privacy-policy` and a custom `404`.
 
-GitHub Pages – Hosting the site directly from the repository
+## Features
 
-🎯 Goals
-Represent my professional identity online
+- Responsive primary navigation with a “More” dropdown and a full-screen mobile menu
+- Dark / light theme, remembered in `localStorage`
+- Project filtering by category plus live text search
+- Portfolio and photography filtering with a keyboard-accessible lightbox
+- Project “case notes”, certificate detail panels and field-note reading dialogs
+- Scroll-reveal animations that respect `prefers-reduced-motion`
+- Back-to-top control, copy-to-clipboard citations and BibTeX
+- Contact form that composes a `mailto:` draft — no server, no stored data
+- Per-page titles, descriptions, canonical URLs, Open Graph/Twitter metadata and JSON-LD
+- Generated `sitemap.xml`, `robots.txt` and `.nojekyll`
+- Semantic landmarks, skip link, visible focus, alt text and lazy-loaded images
 
-Share my development and design projects
+## Stack
 
-Make it easy for potential employers and collaborators to reach out
+- HTML5, CSS3, vanilla JavaScript (ES2019+)
+- Bootstrap 5.3.3, vendored in `assets/vendor/` (layout utilities only; custom design system in `assets/css/main.css`)
+- Node.js 18.17+ for the build, art generation and local preview
+- Google Fonts: Instrument Serif, Manrope, JetBrains Mono
+- GitHub Actions + GitHub Pages for deployment
 
-Continuously update with new skills, certifications, and achievements
+No npm runtime dependencies. `package.json` only exposes scripts.
 
-🚀 Getting Started (For Developers)
-If you'd like to clone, modify, or contribute to this portfolio:
+## Project structure
 
-bash
-Copy
-Edit
-git clone https://github.com/siammahfuz/siammahfuz.github.io
-cd siammahfuz.github.io
-You can open the index.html file directly in a browser or serve it with a live server for development.
+```text
+.
+├── index.html … 404.html      Generated pages (root, used by WAMP)
+├── assets/
+│   ├── css/main.css           Complete design system
+│   ├── js/main.js             Theme, navigation, filters, dialogs, lightbox
+│   ├── img/
+│   │   ├── brand/             Favicon and Open Graph cover
+│   │   ├── profile/           Three real portrait images
+│   │   ├── projects/          18 generated abstract project covers
+│   │   └── portfolio/         14 generated visual/venture covers
+│   └── vendor/                Bootstrap 5.3.3 CSS + JS
+├── data/                      15 JSON content files
+├── src/
+│   ├── layouts/base.html      Shared document shell
+│   └── pages/*.html           Page bodies with front matter
+├── scripts/
+│   ├── build.mjs              Page assembly, sitemap, dist artifact
+│   ├── check.mjs              Static integrity checks
+│   ├── generate-art.mjs       Deterministic SVG cover artwork
+│   └── serve.mjs              Local static preview server
+├── dist/                      Clean production build (generated)
+├── legacy/                    Archived pre-rebuild source
+└── .github/workflows/deploy.yml
+```
 
-📂 Folder Structure (Example)
-bash
-Copy
-Edit
-siammahfuz.github.io/
-├── assets/             # Images, icons, and media
-├── css/                # Custom stylesheets
-├── js/                 # Scripts and interactivity
-├── projects/           # Individual project pages (if applicable)
-├── index.html          # Main homepage
-└── README.md           # Project overview
-📸 Live Preview
-Visit the website here:
-🌐 https://siammahfuz.github.io
+## Local development
 
-🙌 Contributions
-This is a personal portfolio, but constructive feedback, design tips, and performance suggestions are always welcome! You can open an issue or contact me directly.
+Requirements: Node.js 18.17 or newer.
 
-📄 License
-This portfolio is open source for educational and inspirational purposes. You may reference the structure or code, but please do not copy content or branding without permission. Licensed under the MIT License.
+```bash
+npm run build      # build all pages into the root and dist/
+npm run check      # verify JSON, links, assets and metadata
+npm run dev        # build, then serve the root at http://localhost:4173
+npm run preview    # build, then serve dist/ at http://localhost:4173
+npm run art        # regenerate the abstract SVG artwork
+```
 
-💬 Contact
-Md Mahfuzur Rahman Siam
-📧 Email: ksiam3409@gmail.com
-🌐 Portfolio: https://siammahfuz.github.io
-📌 Location: Bangladesh
+There are no dependencies to install for the normal build. If a package manager expects an install step, `npm install` is safe but not required.
+
+### WAMP
+
+Because every page is written to the project root with relative asset paths, opening `http://localhost/siam-portfolio/` in WAMP serves the rebuilt site directly. No Apache rewrite rules are required.
+
+## Editing content
+
+All copy, projects, roles, awards and links are data-driven:
+
+| File | Controls |
+| --- | --- |
+| `data/profile.json` | Identity, bio, stats, principles, SEO defaults |
+| `data/navigation.json` | Header, footer and mobile navigation |
+| `data/projects.json` | 18 project entries and dialog content |
+| `data/ventures.json` | Six venture cards |
+| `data/research.json` | Publication, citation, BibTeX, interests, notes |
+| `data/experience.json` | Professional and leadership timelines |
+| `data/education.json` | Education and scholarships |
+| `data/awards.json` | Awards and recognition |
+| `data/certificates.json` | Training certificates |
+| `data/skills.json` | Skill groups and signature strengths |
+| `data/portfolio.json` | Visual portfolio items |
+| `data/photography.json` | Photography gallery items |
+| `data/insights.json` | Field-note essays |
+| `data/testimonials.json` | Published testimonial(s) |
+| `data/social-links.json` | Social profiles and email |
+
+Run `npm run build && npm run check` after any content edit. See [`CONTENT_UPDATE_GUIDE.md`](CONTENT_UPDATE_GUIDE.md) for a step-by-step workflow.
+
+## Accuracy and media notes
+
+- Every project cover and visual study is **original abstract SVG artwork generated for this site**. None is presented as a product screenshot or client deliverable.
+- The photography page reuses the three real portrait images already published in the source portfolio and applies visible tonal treatments. No stock photography is used.
+- No résumé/CV file was present in the repository, so no download button is offered.
+- Awards, certificates, education, roles and the single testimonial are transcribed from the existing public portfolio and linked to their credential source where one exists.
+- Field Notes are clearly labelled personal essays, not peer-reviewed publications.
+
+Full traceability: [`CONTENT_INVENTORY.md`](CONTENT_INVENTORY.md) and [`SOURCE_LINKS.md`](SOURCE_LINKS.md).
+
+## Deployment
+
+The workflow in `.github/workflows/deploy.yml` builds the site on every push to `main`, runs the integrity checks and publishes `dist/` through GitHub Pages.
+
+1. In **Settings → Pages**, set **Source** to **GitHub Actions**.
+2. Push to `main` (or run the workflow manually).
+3. The site publishes at <https://siammahfuz.github.io/>.
+
+Detailed instructions and troubleshooting: [`GITHUB_PAGES_DEPLOYMENT.md`](GITHUB_PAGES_DEPLOYMENT.md).
+
+## Status
+
+Build, content and local verification are complete. See [`PROJECT_STATUS.md`](PROJECT_STATUS.md) for the verified checklist and known limitations.
+
+---
+
+© Md. Mahfuzur Rahman Siam. All rights reserved. Content and portraits may not be reused without permission.

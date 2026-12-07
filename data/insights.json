@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fault-tolerance-design-philosophy",
+    "title": "Fault Tolerance Is a Design Philosophy",
+    "category": "Research",
+    "date": "2026-11-18",
+    "dateLabel": "18 November 2026",
+    "readTime": "4 min read",
+    "excerpt": "A distributed system is a promise that many parts will behave like one. Fault tolerance is how that promise survives the moment when one part does not.",
+    "body": [
+      "A distributed system is a promise that many parts will behave like one. Fault tolerance is how that promise survives the inevitable moment when one part does not.",
+      "My published research examines fault tolerance in real-life distributed systems, with a specific focus on wireless sensor networks. These networks operate in conditions that are rarely clean: nodes fail, communication breaks down, and the physical environment interferes. The question is not whether something will go wrong. The question is what the system does next.",
+      "That framing is useful well beyond WSNs. In software teams, fault tolerance shows up as graceful degradation, retries with limits, observability, clear ownership, and recovery plans that have actually been rehearsed. In organisations, it shows up as redundancy of knowledge and the ability to keep operating when a key person is unavailable.",
+      "I keep returning to three questions: What can fail? How will we know? How do we recover? A system that can answer those questions honestly is usually more trustworthy than one that simply claims to be reliable.",
+      "The research is technical, but the philosophy is general: design for the failure case, not just the demonstration case."
+    ],
+    "featured": true,
+    "pullQuote": "Design for the failure case, not just the demonstration case."
+  },
+  {
+    "id": "research-to-product",
+    "title": "What Research Teaches a Software Engineer",
+    "category": "Engineering",
+    "date": "2026-10-06",
+    "dateLabel": "6 October 2026",
+    "readTime": "3 min read",
+    "excerpt": "Research habits compound in product work: define the problem, inspect prior art, expose assumptions, and evaluate what actually happened.",
+    "body": [
+      "Research and software engineering are often treated as separate worlds. In practice, the strongest engineering habits I have developed come directly from research practice.",
+      "The first is problem definition. A vague question produces a vague solution. Research forces you to state what you are investigating, for whom, and under what constraints. Product work benefits from the same discipline.",
+      "The second is prior art. Before building, it helps to know what has already been tried, what failed, and why. Literature review and competitive research are cousins.",
+      "The third is making assumptions visible. In research, an unstated assumption is a weakness. In engineering, it becomes a hidden dependency or a future incident.",
+      "The fourth is evaluation. It is easy to ship something and call it successful. It is harder to define what success means before you build it, then measure honestly.",
+      "None of this makes engineering slower. It makes the second iteration much faster."
+    ],
+    "featured": true,
+    "pullQuote": "A vague question produces a vague solution."
+  },
+  {
+    "id": "design-technology-human",
+    "title": "Design Is How Technology Becomes Human",
+    "category": "Design",
+    "date": "2026-08-22",
+    "dateLabel": "22 August 2026",
+    "readTime": "3 min read",
+    "excerpt": "Design is not decoration layered on top of engineering. It is the interface where technical decisions become lived experience.",
+    "body": [
+      "Design is not decoration layered on top of engineering. It is the interface where technical decisions become lived experience.",
+      "A system can be technically correct and still fail the person using it. The failure might be unclear hierarchy, an unhelpful error message, a form that asks for the same information twice, or a page that looks calm but hides the next action.",
+      "My design practice draws from photography as much as from software: composition, contrast, timing, and restraint. A photograph works when the frame contains what matters and excludes what does not. An interface works the same way.",
+      "Good design also has to survive real content. It cannot depend on perfect copy, ideal data, or a demo that never meets an edge case. It needs rhythm, hierarchy, and language that still make sense when the situation is messy.",
+      "The goal is not to make technology look human. It is to make technology easier for humans to trust, understand, and use."
+    ],
+    "featured": true,
+    "pullQuote": "A photograph works when the frame contains what matters. An interface works the same way."
+  },
+  {
+    "id": "creative-brights-notes",
+    "title": "Building Creative Brights: Notes on Entrepreneurship",
+    "category": "Ventures",
+    "date": "2026-07-10",
+    "dateLabel": "10 July 2026",
+    "readTime": "4 min read",
+    "excerpt": "Creative Brights Technology brings engineering, design, and digital growth into one practice. The hardest part is keeping all three honest.",
+    "body": [
+      "Creative Brights Technology began from a simple observation: digital work is most effective when engineering, design, and growth are not treated as separate handoffs.",
+      "A website is not just code. It is positioning, structure, content, interaction, performance, and measurement. When those decisions are made by disconnected teams, the result often looks fine and works poorly — or works technically and says nothing.",
+      "As Founder, MD & CEO, my role is to keep the practice joined up. That means caring about the architecture and the first sentence on the page. It means asking what the product is for before asking what technology it should use.",
+      "Entrepreneurship also makes research sharper. Constraints are real. Feedback is immediate. You learn which assumptions survive contact with a customer, a deadline, or a budget.",
+      "The company is still a work in progress, which is the honest way to describe any living practice. The standard is simple: build things that are useful, clear, and made with care."
+    ],
+    "featured": true,
+    "pullQuote": "Build things that are useful, clear, and made with care."
+  },
+  {
+    "id": "between-dhaka-and-florence",
+    "title": "Between Dhaka and Florence",
+    "category": "Personal",
+    "date": "2026-06-14",
+    "dateLabel": "14 June 2026",
+    "readTime": "3 min read",
+    "excerpt": "A new chapter of postgraduate study and research at the University of Florence, carried forward from a decade of learning in Bangladesh.",
+    "body": [
+      "Moving into postgraduate study at the University of Florence is a new chapter in a path that began in Bangladesh.",
+      "The through-line has been curiosity about how systems work: computer systems, yes, but also systems of design, communication, and organisation. That curiosity led through a B.Sc. in Computer Science & Engineering at State University of Bangladesh, into software engineering and quality assurance, and now into research on distributed systems.",
+      "Florence brings a different rhythm. The work is more focused, the questions are longer, and the distance from familiar context makes assumptions easier to notice.",
+      "I am still building, still designing, and still making things. The location changes; the practice continues."
+    ],
+    "featured": false,
+    "pullQuote": "The location changes; the practice continues."
+  }
+]

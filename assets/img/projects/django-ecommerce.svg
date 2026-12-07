@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Abstract cover artwork: Django Commerce">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6ad74" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#94b8b4" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#121014" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="42%" r="75%">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.42"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="#121014"/>
+  <g stroke="#f5eee6" stroke-opacity="0.055" stroke-width="1"><line x1="50" y1="0" x2="50" y2="500"/><line x1="100" y1="0" x2="100" y2="500"/><line x1="150" y1="0" x2="150" y2="500"/><line x1="200" y1="0" x2="200" y2="500"/><line x1="250" y1="0" x2="250" y2="500"/><line x1="300" y1="0" x2="300" y2="500"/><line x1="350" y1="0" x2="350" y2="500"/><line x1="400" y1="0" x2="400" y2="500"/><line x1="450" y1="0" x2="450" y2="500"/><line x1="500" y1="0" x2="500" y2="500"/><line x1="550" y1="0" x2="550" y2="500"/><line x1="600" y1="0" x2="600" y2="500"/><line x1="650" y1="0" x2="650" y2="500"/><line x1="700" y1="0" x2="700" y2="500"/><line x1="750" y1="0" x2="750" y2="500"/><line x1="0" y1="50" x2="800" y2="50"/><line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="150" x2="800" y2="150"/><line x1="0" y1="200" x2="800" y2="200"/><line x1="0" y1="250" x2="800" y2="250"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="350" x2="800" y2="350"/><line x1="0" y1="400" x2="800" y2="400"/><line x1="0" y1="450" x2="800" y2="450"/></g>
+  <g fill="none" stroke-linecap="round"><path d="M 30 90 C 200 59, 340 121, 480 74.5 S 700 121, 770 90" stroke="#e6ad74" stroke-opacity="0.34" stroke-width="1.5"/><path d="M 30 108 C 200 80, 340 136, 480 94 S 700 136, 770 108" stroke="#f5eee6" stroke-opacity="0.329" stroke-width="1"/><path d="M 30 126 C 200 94, 340 158, 480 110 S 700 158, 770 126" stroke="#f5eee6" stroke-opacity="0.318" stroke-width="1"/><path d="M 30 144 C 200 123, 340 165, 480 133.5 S 700 165, 770 144" stroke="#f5eee6" stroke-opacity="0.30700000000000005" stroke-width="1"/><path d="M 30 162 C 200 130, 340 194, 480 146 S 700 194, 770 162" stroke="#f5eee6" stroke-opacity="0.29600000000000004" stroke-width="1"/><path d="M 30 180 C 200 143, 340 217, 480 161.5 S 700 217, 770 180" stroke="#e6ad74" stroke-opacity="0.28500000000000003" stroke-width="1.5"/><path d="M 30 198 C 200 163, 340 233, 480 180.5 S 700 233, 770 198" stroke="#f5eee6" stroke-opacity="0.274" stroke-width="1"/><path d="M 30 216 C 200 186, 340 246, 480 201 S 700 246, 770 216" stroke="#f5eee6" stroke-opacity="0.263" stroke-width="1"/><path d="M 30 234 C 200 215, 340 253, 480 224.5 S 700 253, 770 234" stroke="#f5eee6" stroke-opacity="0.252" stroke-width="1"/><path d="M 30 252 C 200 219, 340 285, 480 235.5 S 700 285, 770 252" stroke="#f5eee6" stroke-opacity="0.24100000000000005" stroke-width="1"/><path d="M 30 270 C 200 233, 340 307, 480 251.5 S 700 307, 770 270" stroke="#e6ad74" stroke-opacity="0.23000000000000004" stroke-width="1.5"/><path d="M 30 288 C 200 267, 340 309, 480 277.5 S 700 309, 770 288" stroke="#f5eee6" stroke-opacity="0.21900000000000003" stroke-width="1"/><path d="M 30 306 C 200 285, 340 327, 480 295.5 S 700 327, 770 306" stroke="#f5eee6" stroke-opacity="0.20800000000000002" stroke-width="1"/><path d="M 30 324 C 200 300, 340 348, 480 312 S 700 348, 770 324" stroke="#f5eee6" stroke-opacity="0.19700000000000004" stroke-width="1"/><path d="M 30 342 C 200 323, 340 361, 480 332.5 S 700 361, 770 342" stroke="#f5eee6" stroke-opacity="0.18600000000000003" stroke-width="1"/><path d="M 30 360 C 200 323, 340 397, 480 341.5 S 700 397, 770 360" stroke="#e6ad74" stroke-opacity="0.17500000000000004" stroke-width="1.5"/><path d="M 30 378 C 200 358, 340 398, 480 368 S 700 398, 770 378" stroke="#f5eee6" stroke-opacity="0.16400000000000003" stroke-width="1"/><path d="M 30 396 C 200 354, 340 438, 480 375 S 700 438, 770 396" stroke="#f5eee6" stroke-opacity="0.15300000000000002" stroke-width="1"/></g>
+  
+  <rect width="800" height="500" fill="url(#vignette)"/>
+  <rect width="800" height="500" filter="url(#grain)" opacity="0.6"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#f5eee6">
+    <text x="46" y="458" font-size="21" letter-spacing="1">Django Commerce</text>
+  </g>
+  <g font-family="'Courier New', monospace" fill="#5e5762" font-size="10" letter-spacing="3">
+    <text x="46" y="476">SIAM — ECOM-15</text>
+    <text x="754" y="476" text-anchor="end">ORIGINAL ARTWORK / 2026</text>
+  </g>
+  <rect x="26" y="26" width="748" height="448" fill="none" stroke="#5e5762" stroke-opacity="0.28"/>
+  
+</svg>

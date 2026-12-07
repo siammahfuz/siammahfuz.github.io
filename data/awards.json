@@ -1,0 +1,47 @@
+[
+  {
+    "id": "author-certificate",
+    "title": "Author Certificate",
+    "issuer": "International Journal of Innovative Science and Research Technology (IJISRT)",
+    "category": "Recognition",
+    "description": "Author Recognition Certificate.",
+    "credentialUrl": "https://www.linkedin.com/in/md-mahfuzur-rahman-siam/overlay/Certifications/534042923/treasury/?profileId=ACoAAC8PK8UBqaFqy5aEw7wfCX_qRMYWc4VYpoI",
+    "featured": true
+  },
+  {
+    "id": "gsj-certificate",
+    "title": "GSJ Certificate",
+    "issuer": "Global Scientific Journals (GSJ)",
+    "category": "Recognition",
+    "description": "Certificate of Recognition.",
+    "credentialUrl": "https://www.linkedin.com/in/md-mahfuzur-rahman-siam/overlay/Certifications/589363089/treasury/?profileId=ACoAAC8PK8UBqaFqy5aEw7wfCX_qRMYWc4VYpoI",
+    "featured": true
+  },
+  {
+    "id": "gen-dev-hackathon",
+    "title": "GEN-DEV Hackathon 2024",
+    "issuer": "Hackathon / Software Development",
+    "category": "Participation",
+    "description": "Hackathon Participation Certificate.",
+    "credentialUrl": "https://www.linkedin.com/in/md-mahfuzur-rahman-siam/overlay/Certifications/143256439/treasury/?profileId=ACoAAC8PK8UBqaFqy5aEw7wfCX_qRMYWc4VYpoI",
+    "featured": true
+  },
+  {
+    "id": "acm-icpc",
+    "title": "ACM ICPC Regional Programming Contest",
+    "issuer": "ACM ICPC — 2020, 2021, 2022 & 2023",
+    "category": "Participation",
+    "description": "Programming Contest Participation Certificates.",
+    "credentialUrl": "https://www.linkedin.com/in/md-mahfuzur-rahman-siam/overlay/Certifications/1475785741/treasury/?profileId=ACoAAC8PK8UBqaFqy5aEw7wfCX_qRMYWc4VYpoI",
+    "featured": true
+  },
+  {
+    "id": "team-subsequence",
+    "title": "Team Subsequence",
+    "issuer": "Competitive Programming Team",
+    "category": "Participation",
+    "description": "Team / Programming Activity Certificate.",
+    "credentialUrl": "https://www.linkedin.com/in/md-mahfuzur-rahman-siam/overlay/Certifications/143256439/treasury/?profileId=ACoAAC8PK8UBqaFqy5aEw7wfCX_qRMYWc4VYpoI",
+    "featured": false
+  }
+]

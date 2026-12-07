@@ -1,0 +1,116 @@
+[
+  {
+    "id": "software-engineering",
+    "number": "01",
+    "title": "Software Engineering",
+    "eyebrow": "Build",
+    "summary": "Full-stack product engineering — from data models and APIs to the interfaces people actually use.",
+    "description": "I design and build web applications with a focus on maintainable architecture, clear interfaces, and reliable delivery. My work spans Laravel and PHP backends, Vue.js and JavaScript frontends, MySQL data modelling, and quality assurance.",
+    "deliverables": [
+      "Laravel & PHP applications",
+      "Vue.js & JavaScript interfaces",
+      "MySQL data modelling",
+      "REST APIs",
+      "Testing & QA workflows"
+    ],
+    "image": "assets/img/portfolio/venture-software.svg",
+    "imageAlt": "Abstract geometric artwork representing software engineering",
+    "href": "projects.html",
+    "linkLabel": "Explore projects"
+  },
+  {
+    "id": "research-innovation",
+    "number": "02",
+    "title": "Research & Innovation",
+    "eyebrow": "Investigate",
+    "summary": "Research at the intersection of distributed systems, wireless sensor networks, and emerging technology.",
+    "description": "My published research explores fault tolerance in real-life distributed systems with wireless sensor networks. I am interested in how systems detect failure, recover gracefully, and remain useful under real-world constraints — alongside ongoing exploration in AI/ML and cybersecurity.",
+    "deliverables": [
+      "Fault tolerance & distributed systems",
+      "Wireless sensor networks",
+      "Literature review & academic writing",
+      "AI/ML exploration",
+      "Cybersecurity fundamentals"
+    ],
+    "image": "assets/img/portfolio/venture-research.svg",
+    "imageAlt": "Abstract network artwork representing research and distributed systems",
+    "href": "research.html",
+    "linkLabel": "Read the research"
+  },
+  {
+    "id": "creative-brights",
+    "number": "03",
+    "title": "Creative Brights Technology",
+    "eyebrow": "Venture",
+    "summary": "Founder, MD & CEO of a software development company building digital products and brand experiences.",
+    "description": "Creative Brights Technology delivers custom website development, web applications, mobile apps, UI/UX design, eCommerce platforms, Laravel and Vue.js development, SEO, and digital marketing. As Founder, MD & CEO, I lead the company's direction across engineering, design, and client work.",
+    "deliverables": [
+      "Custom websites",
+      "Web & mobile applications",
+      "UI/UX design",
+      "eCommerce platforms",
+      "SEO & digital marketing"
+    ],
+    "image": "assets/img/portfolio/venture-creativebrights.svg",
+    "imageAlt": "Abstract brand artwork for Creative Brights Technology",
+    "href": "ventures.html#creative-brights",
+    "linkLabel": "Meet the venture"
+  },
+  {
+    "id": "web-applications",
+    "number": "04",
+    "title": "Web Application Development",
+    "eyebrow": "Ship",
+    "summary": "Custom platforms, dashboards, commerce systems, and internal tools built for real operational needs.",
+    "description": "From CRM and POS systems to learning platforms and eCommerce experiences, I build applications that turn business processes into clear, usable software. Projects include a professional CRM, a SaaS business hub, a POS management system, invoice tooling, and multiple commerce platforms.",
+    "deliverables": [
+      "Business dashboards",
+      "CRM & POS systems",
+      "eCommerce platforms",
+      "Learning platforms",
+      "Internal tools"
+    ],
+    "image": "assets/img/portfolio/venture-web.svg",
+    "imageAlt": "Abstract interface artwork representing web application development",
+    "href": "projects.html",
+    "linkLabel": "View the work"
+  },
+  {
+    "id": "design",
+    "number": "05",
+    "title": "UI/UX & Graphic Design",
+    "eyebrow": "Shape",
+    "summary": "Interfaces, brand systems, and visual identities shaped by an editorial, structured approach.",
+    "description": "I work across UI/UX and graphic design — from layout systems and digital interfaces to brand assets and visual communication. My design approach is editorial, structured, and grounded in clarity: every element should earn its place.",
+    "deliverables": [
+      "UI/UX design",
+      "Brand identity",
+      "Editorial layout",
+      "Adobe Photoshop & Illustrator",
+      "Digital campaign assets"
+    ],
+    "image": "assets/img/portfolio/venture-design.svg",
+    "imageAlt": "Abstract typographic artwork representing design practice",
+    "href": "portfolio.html",
+    "linkLabel": "Browse the portfolio"
+  },
+  {
+    "id": "photography",
+    "number": "06",
+    "title": "Photography & Digital Creativity",
+    "eyebrow": "Observe",
+    "summary": "Portrait and editorial photography, visual storytelling, and content for digital channels.",
+    "description": "Photography is part of my creative practice. I use it to study light, composition, and presence — skills that carry directly into interface design, brand storytelling, and content creation across Facebook, YouTube, Instagram, and TikTok.",
+    "deliverables": [
+      "Portrait & editorial photography",
+      "Visual storytelling",
+      "Content creation",
+      "Social media visuals",
+      "Creative direction"
+    ],
+    "image": "assets/img/portfolio/venture-photography.svg",
+    "imageAlt": "Abstract photographic artwork with light and grain",
+    "href": "photography.html",
+    "linkLabel": "Enter the gallery"
+  }
+]

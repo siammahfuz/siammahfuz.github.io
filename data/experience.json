@@ -1,0 +1,162 @@
+{
+  "professional": [
+    {
+      "id": "university-of-florence",
+      "role": "Research Assistant",
+      "organization": "University of Florence",
+      "period": "July 2026 — Present",
+      "start": "2026-07",
+      "end": "",
+      "current": true,
+      "type": "Research",
+      "description": "Research assistance at the University of Florence, connected to ongoing work in software science and distributed systems.",
+      "highlights": [
+        "Research focus: fault tolerance in distributed systems",
+        "Wireless sensor network reliability"
+      ],
+      "featured": true
+    },
+    {
+      "id": "creative-brights",
+      "role": "Founder, MD & CEO",
+      "organization": "Creative Brights Technology",
+      "period": "January 2024 — Present",
+      "start": "2024-01",
+      "end": "",
+      "current": true,
+      "type": "Entrepreneurship",
+      "description": "Leading a software development company delivering custom websites, web applications, mobile apps, UI/UX design, eCommerce platforms, Laravel and Vue.js development, SEO, and digital marketing.",
+      "highlights": [
+        "Company direction and leadership",
+        "Engineering, design, and digital growth services",
+        "Product and client work across web and commerce"
+      ],
+      "featured": true
+    },
+    {
+      "id": "flexbit-solutions",
+      "role": "Software Engineer",
+      "organization": "Flexbit Solutions",
+      "period": "August 2025 — Present",
+      "start": "2025-08",
+      "end": "",
+      "current": true,
+      "type": "Software Engineering",
+      "description": "Software engineering role at Flexbit Solutions.",
+      "highlights": [
+        "Software engineering",
+        "Product development"
+      ],
+      "featured": true
+    },
+    {
+      "id": "marlee-research",
+      "role": "Research & Community Support",
+      "organization": "Marlee",
+      "period": "July 2025 — August 2025",
+      "start": "2025-07",
+      "end": "2025-08",
+      "current": false,
+      "type": "Research",
+      "description": "Research and community support role at Marlee.",
+      "highlights": [
+        "Research support",
+        "Community support"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tns-sqa",
+      "role": "Software Quality Assurance Engineer",
+      "organization": "TNS",
+      "period": "January 2025 — June 2025",
+      "start": "2025-01",
+      "end": "2025-06",
+      "current": false,
+      "type": "Quality Assurance",
+      "description": "Software quality assurance engineering role at TNS.",
+      "highlights": [
+        "Software quality assurance",
+        "Testing and quality workflows"
+      ],
+      "featured": true
+    },
+    {
+      "id": "marlee-programmer",
+      "role": "Computer Programmer",
+      "organization": "Marlee",
+      "period": "July 2024 — December 2024",
+      "start": "2024-07",
+      "end": "2024-12",
+      "current": false,
+      "type": "Software Engineering",
+      "description": "Computer programming role at Marlee.",
+      "highlights": [
+        "Programming",
+        "Software development"
+      ],
+      "featured": false
+    },
+    {
+      "id": "cefalo-fullstack",
+      "role": "Full Stack Developer",
+      "organization": "Cefalo",
+      "period": "January 2024 — June 2024",
+      "start": "2024-01",
+      "end": "2024-06",
+      "current": false,
+      "type": "Software Engineering",
+      "description": "Full-stack development role at Cefalo.",
+      "highlights": [
+        "Full-stack development",
+        "Web application delivery"
+      ],
+      "featured": false
+    }
+  ],
+  "leadership": [
+    {
+      "role": "General Secretary & President",
+      "organization": "SUB Computing Club",
+      "period": "January 2023 — December 2023",
+      "type": "Leadership"
+    },
+    {
+      "role": "Class Representative, 53 Batch, Department of CSE",
+      "organization": "State University of Bangladesh",
+      "period": "January 2020 — May 2024",
+      "type": "Representation"
+    },
+    {
+      "role": "President, Mohammadpur Government College Science Club",
+      "organization": "Mohammadpur Government College",
+      "period": "July 2017 — June 2019",
+      "type": "Leadership"
+    },
+    {
+      "role": "Class Captain of Class 11 & 12",
+      "organization": "Mohammadpur Government College",
+      "period": "July 2017 — June 2019",
+      "type": "Representation"
+    },
+    {
+      "role": "President, Student Cabinet 2016",
+      "organization": "Hosnabad High School",
+      "period": "January 2016 — December 2016",
+      "type": "Leadership"
+    },
+    {
+      "role": "Class Captain from Class 6 — Class 10",
+      "organization": "Hosnabad High School",
+      "period": "January 2016 — December 2016",
+      "type": "Representation"
+    },
+    {
+      "role": "Class Captain from Class 1 — Class 5",
+      "organization": "117 No Utter Hosnabad Ahmad Abdullah Govt. Primary School",
+      "period": "January 2007 — December 2011",
+      "type": "Representation"
+    }
+  ],
+  "note": "Professional and leadership entries are transcribed from the source portfolio. The source does not provide detailed role descriptions, so entries intentionally avoid inventing responsibilities or outcomes."
+}

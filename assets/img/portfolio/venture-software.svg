@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Abstract cover artwork: Software Engineering">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8b06a" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#8fc7b6" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0a0d12" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="42%" r="75%">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.42"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="#0a0d12"/>
+  <g stroke="#f4f1ea" stroke-opacity="0.055" stroke-width="1"><line x1="50" y1="0" x2="50" y2="500"/><line x1="100" y1="0" x2="100" y2="500"/><line x1="150" y1="0" x2="150" y2="500"/><line x1="200" y1="0" x2="200" y2="500"/><line x1="250" y1="0" x2="250" y2="500"/><line x1="300" y1="0" x2="300" y2="500"/><line x1="350" y1="0" x2="350" y2="500"/><line x1="400" y1="0" x2="400" y2="500"/><line x1="450" y1="0" x2="450" y2="500"/><line x1="500" y1="0" x2="500" y2="500"/><line x1="550" y1="0" x2="550" y2="500"/><line x1="600" y1="0" x2="600" y2="500"/><line x1="650" y1="0" x2="650" y2="500"/><line x1="700" y1="0" x2="700" y2="500"/><line x1="750" y1="0" x2="750" y2="500"/><line x1="0" y1="50" x2="800" y2="50"/><line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="150" x2="800" y2="150"/><line x1="0" y1="200" x2="800" y2="200"/><line x1="0" y1="250" x2="800" y2="250"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="350" x2="800" y2="350"/><line x1="0" y1="400" x2="800" y2="400"/><line x1="0" y1="450" x2="800" y2="450"/></g>
+  <g fill="none" stroke-linecap="square"><path d="M 670 330 h 173 v 44 h -77.85000000000001" stroke="#e8b06a" stroke-opacity="0.4400593493226916" stroke-width="1.3"/><path d="M 620 270 h 76 v 84 h -34.2" stroke="#f4f1ea" stroke-opacity="0.4072551282681525" stroke-width="1.3"/><path d="M 680 200 h -132 v 80 h -59.4" stroke="#f4f1ea" stroke-opacity="0.3843599237129093" stroke-width="1.3"/><path d="M 580 210 h 89 v 58 h -40.050000000000004" stroke="#f4f1ea" stroke-opacity="0.4628785169776529" stroke-width="1.3"/><path d="M 100 200 h -183 v 89 h -82.35000000000001" stroke="#f4f1ea" stroke-opacity="0.5020910049881786" stroke-width="1.3"/><path d="M 260 270 h 119 v 116 h -53.550000000000004" stroke="#e8b06a" stroke-opacity="0.39568784871138635" stroke-width="1.3"/><path d="M 390 170 h -117 v 41 h -52.65" stroke="#f4f1ea" stroke-opacity="0.4702989514078945" stroke-width="1.3"/><path d="M 440 250 h 106 v 111 h -47.7" stroke="#f4f1ea" stroke-opacity="0.5094944372866304" stroke-width="1.3"/><path d="M 460 290 h 176 v 90 h -79.2" stroke="#f4f1ea" stroke-opacity="0.516751195313409" stroke-width="1.3"/><path d="M 200 380 h 155 v 63 h -69.75" stroke="#f4f1ea" stroke-opacity="0.36511262744665146" stroke-width="1.3"/><path d="M 610 390 h 108 v 42 h -48.6" stroke="#e8b06a" stroke-opacity="0.4982005782518536" stroke-width="1.3"/><path d="M 240 180 h 178 v 96 h -80.10000000000001" stroke="#f4f1ea" stroke-opacity="0.5026999102532864" stroke-width="1.3"/><path d="M 370 110 h 162 v 98 h -72.9" stroke="#f4f1ea" stroke-opacity="0.4250219415035099" stroke-width="1.3"/><path d="M 350 340 h 159 v 65 h -71.55" stroke="#f4f1ea" stroke-opacity="0.4344817545358092" stroke-width="1.3"/><path d="M 580 330 h 71 v 101 h -31.95" stroke="#f4f1ea" stroke-opacity="0.36593608014285567" stroke-width="1.3"/><path d="M 150 150 h 84 v 61 h -37.800000000000004" stroke="#e8b06a" stroke-opacity="0.45568077267147605" stroke-width="1.3"/><circle cx="670" cy="330" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="620" cy="270" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="680" cy="200" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="580" cy="210" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="100" cy="200" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="260" cy="270" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="390" cy="170" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="440" cy="250" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="460" cy="290" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="200" cy="380" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="610" cy="390" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="240" cy="180" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="370" cy="110" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="350" cy="340" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="580" cy="330" r="3.2" fill="#e8b06a" fill-opacity="0.7"/><circle cx="150" cy="150" r="3.2" fill="#e8b06a" fill-opacity="0.7"/></g>
+  
+  <rect width="800" height="500" fill="url(#vignette)"/>
+  <rect width="800" height="500" filter="url(#grain)" opacity="0.6"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#f4f1ea">
+    <text x="46" y="458" font-size="21" letter-spacing="1">Software Engineering</text>
+  </g>
+  <g font-family="'Courier New', monospace" fill="#5f6268" font-size="10" letter-spacing="3">
+    <text x="46" y="476">SIAM — VENTURE-01</text>
+    <text x="754" y="476" text-anchor="end">ORIGINAL ARTWORK / 2026</text>
+  </g>
+  <rect x="26" y="26" width="748" height="448" fill="none" stroke="#5f6268" stroke-opacity="0.28"/>
+  
+</svg>

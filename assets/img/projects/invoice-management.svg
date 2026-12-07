@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Abstract cover artwork: Invoice System">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dba96b" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#8ab7a8" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0b1013" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="42%" r="75%">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.42"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="#0b1013"/>
+  <g stroke="#eef1ee" stroke-opacity="0.055" stroke-width="1"><line x1="50" y1="0" x2="50" y2="500"/><line x1="100" y1="0" x2="100" y2="500"/><line x1="150" y1="0" x2="150" y2="500"/><line x1="200" y1="0" x2="200" y2="500"/><line x1="250" y1="0" x2="250" y2="500"/><line x1="300" y1="0" x2="300" y2="500"/><line x1="350" y1="0" x2="350" y2="500"/><line x1="400" y1="0" x2="400" y2="500"/><line x1="450" y1="0" x2="450" y2="500"/><line x1="500" y1="0" x2="500" y2="500"/><line x1="550" y1="0" x2="550" y2="500"/><line x1="600" y1="0" x2="600" y2="500"/><line x1="650" y1="0" x2="650" y2="500"/><line x1="700" y1="0" x2="700" y2="500"/><line x1="750" y1="0" x2="750" y2="500"/><line x1="0" y1="50" x2="800" y2="50"/><line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="150" x2="800" y2="150"/><line x1="0" y1="200" x2="800" y2="200"/><line x1="0" y1="250" x2="800" y2="250"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="350" x2="800" y2="350"/><line x1="0" y1="400" x2="800" y2="400"/><line x1="0" y1="450" x2="800" y2="450"/></g>
+  <g><rect x="70" y="82" width="8" height="348" fill="#dba96b" fill-opacity="0.14"/><rect x="100" y="303" width="12" height="127" fill="#eef1ee" fill-opacity="0.21000000000000002"/><rect x="130" y="216" width="16" height="214" fill="#eef1ee" fill-opacity="0.28"/><rect x="160" y="349" width="8" height="81" fill="#eef1ee" fill-opacity="0.35000000000000003"/><rect x="190" y="84" width="12" height="346" fill="#eef1ee" fill-opacity="0.42000000000000004"/><rect x="220" y="336" width="16" height="94" fill="#eef1ee" fill-opacity="0.14"/><rect x="250" y="351" width="8" height="79" fill="#dba96b" fill-opacity="0.21000000000000002"/><rect x="280" y="312" width="12" height="118" fill="#eef1ee" fill-opacity="0.28"/><rect x="310" y="93" width="16" height="337" fill="#eef1ee" fill-opacity="0.35000000000000003"/><rect x="340" y="178" width="8" height="252" fill="#eef1ee" fill-opacity="0.42000000000000004"/><rect x="370" y="195" width="12" height="235" fill="#eef1ee" fill-opacity="0.14"/><rect x="400" y="309" width="16" height="121" fill="#eef1ee" fill-opacity="0.21000000000000002"/><rect x="430" y="190" width="8" height="240" fill="#dba96b" fill-opacity="0.28"/><rect x="460" y="71" width="12" height="359" fill="#eef1ee" fill-opacity="0.35000000000000003"/><rect x="490" y="273" width="16" height="157" fill="#eef1ee" fill-opacity="0.42000000000000004"/><rect x="520" y="251" width="8" height="179" fill="#eef1ee" fill-opacity="0.14"/><rect x="550" y="201" width="12" height="229" fill="#eef1ee" fill-opacity="0.21000000000000002"/><rect x="580" y="335" width="16" height="95" fill="#eef1ee" fill-opacity="0.28"/><rect x="610" y="176" width="8" height="254" fill="#dba96b" fill-opacity="0.35000000000000003"/><rect x="640" y="325" width="12" height="105" fill="#eef1ee" fill-opacity="0.42000000000000004"/><rect x="670" y="308" width="16" height="122" fill="#eef1ee" fill-opacity="0.14"/><rect x="700" y="224" width="8" height="206" fill="#eef1ee" fill-opacity="0.21000000000000002"/><line x1="60" y1="434" x2="740" y2="434" stroke="#576063" stroke-opacity="0.5"/></g>
+  
+  <rect width="800" height="500" fill="url(#vignette)"/>
+  <rect width="800" height="500" filter="url(#grain)" opacity="0.6"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#eef1ee">
+    <text x="46" y="458" font-size="21" letter-spacing="1">Invoice System</text>
+  </g>
+  <g font-family="'Courier New', monospace" fill="#576063" font-size="10" letter-spacing="3">
+    <text x="46" y="476">SIAM — INV-14</text>
+    <text x="754" y="476" text-anchor="end">ORIGINAL ARTWORK / 2026</text>
+  </g>
+  <rect x="26" y="26" width="748" height="448" fill="none" stroke="#576063" stroke-opacity="0.28"/>
+  
+</svg>

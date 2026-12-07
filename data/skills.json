@@ -1,0 +1,123 @@
+{
+  "intro": "A cross-disciplinary toolkit built across research, product engineering, quality assurance, design, and digital communication.",
+  "signature": [
+    "Full-stack engineering",
+    "Research & academic writing",
+    "UI/UX & brand design",
+    "Photography & visual storytelling"
+  ],
+  "groups": [
+    {
+      "id": "engineering",
+      "title": "Engineering",
+      "description": "Building and shipping full-stack web applications.",
+      "items": [
+        "Laravel",
+        "PHP",
+        "Vue.js",
+        "JavaScript",
+        "MySQL",
+        "REST APIs",
+        "HTML5",
+        "CSS3",
+        "Bootstrap",
+        "Tailwind CSS",
+        "jQuery",
+        "Git",
+        "GitHub",
+        "Linux"
+      ]
+    },
+    {
+      "id": "programming",
+      "title": "Programming languages",
+      "description": "Languages used across coursework, projects, and experiments.",
+      "items": [
+        "C",
+        "C++",
+        "Java",
+        "Python",
+        "PHP",
+        "JavaScript",
+        "SQL"
+      ]
+    },
+    {
+      "id": "quality",
+      "title": "Quality assurance",
+      "description": "Testing and quality workflows from professional SQA practice.",
+      "items": [
+        "Manual testing",
+        "Test case design",
+        "Bug reporting",
+        "Regression testing",
+        "Functional testing",
+        "SQA documentation"
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Design & creative",
+      "description": "Visual systems, interfaces, and editorial communication.",
+      "items": [
+        "UI/UX design",
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Brand identity",
+        "Editorial layout",
+        "Photography",
+        "Content creation"
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "Digital growth",
+      "description": "Helping digital products reach and connect with people.",
+      "items": [
+        "SEO",
+        "Digital marketing",
+        "WordPress",
+        "Social media content",
+        "Campaign visuals"
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research",
+      "description": "Turning questions into structured, evidence-led work.",
+      "items": [
+        "Academic writing",
+        "Literature review",
+        "Fault tolerance",
+        "Distributed systems",
+        "Wireless sensor networks",
+        "AI/ML exploration",
+        "Python data workflows"
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Security",
+      "description": "Security fundamentals and responsible practice.",
+      "items": [
+        "Cybersecurity fundamentals",
+        "Ethical hacking",
+        "Cyber hygiene"
+      ]
+    },
+    {
+      "id": "explored",
+      "title": "Also explored",
+      "description": "Additional technologies represented in public repositories and study.",
+      "items": [
+        "Django",
+        "Angular",
+        "ASP.NET Core",
+        "C#",
+        "Go",
+        "Java Spring",
+        "SQLite"
+      ]
+    }
+  ]
+}

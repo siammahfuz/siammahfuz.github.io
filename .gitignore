@@ -1,0 +1,11 @@
+# Local tooling and generated output
+node_modules/
+dist/
+qa-temp.mjs
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/

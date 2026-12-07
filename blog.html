@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Field Notes — SIAM | Essays on Research, Engineering &amp; Design</title>
+  <meta name="description" content="Field notes by Md. Mahfuzur Rahman Siam — personal essays on fault tolerance, research practice, software engineering and design.">
+  <meta name="author" content="Md. Mahfuzur Rahman Siam">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#07090c">
+  <link rel="canonical" href="https://siammahfuz.github.io/blog.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SIAM — Md. Mahfuzur Rahman Siam">
+  <meta property="og:title" content="Field Notes — SIAM | Essays on Research, Engineering &amp; Design">
+  <meta property="og:description" content="Field notes by Md. Mahfuzur Rahman Siam — personal essays on fault tolerance, research practice, software engineering and design.">
+  <meta property="og:url" content="https://siammahfuz.github.io/blog.html">
+  <meta property="og:image" content="https://siammahfuz.github.io/assets/img/brand/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SIAM portfolio cover with a portrait of Md. Mahfuzur Rahman Siam">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Field Notes — SIAM | Essays on Research, Engineering &amp; Design">
+  <meta name="twitter:description" content="Field notes by Md. Mahfuzur Rahman Siam — personal essays on fault tolerance, research practice, software engineering and design.">
+  <meta name="twitter:image" content="https://siammahfuz.github.io/assets/img/brand/og-cover.jpg">
+
+  <link rel="icon" href="assets/img/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/profile/siam-portrait.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <script>
+    (function () {
+      var theme = 'dark';
+      try {
+        theme = localStorage.getItem('siam-theme') ||
+          (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      } catch (error) {
+        theme = 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.classList.add('js');
+      window.__siamRevealTimer = window.setTimeout(function () {
+        document.documentElement.classList.add('reveal-fallback');
+      }, 4000);
+    }());
+  </script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Blog",
+      "@id": "https://siammahfuz.github.io/blog.html#webpage",
+      "url": "https://siammahfuz.github.io/blog.html",
+      "name": "Field Notes — SIAM | Essays on Research, Engineering & Design",
+      "description": "Field notes by Md. Mahfuzur Rahman Siam — personal essays on fault tolerance, research practice, software engineering and design.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://siammahfuz.github.io/#website",
+        "url": "https://siammahfuz.github.io/",
+        "name": "SIAM — Md. Mahfuzur Rahman Siam"
+      },
+      "about": {
+        "@id": "https://siammahfuz.github.io/#person"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://siammahfuz.github.io/#person",
+      "name": "Md. Mahfuzur Rahman Siam",
+      "url": "https://siammahfuz.github.io/",
+      "image": "https://siammahfuz.github.io/assets/img/profile/siam-portrait.jpg",
+      "jobTitle": "Researcher, Software Engineer & Entrepreneur",
+      "email": "mailto:ksiam3409@gmail.com",
+      "telephone": "+880 1308-806509",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dhaka",
+        "addressCountry": "BD"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/md-mahfuzur-rahman-siam/",
+        "https://github.com/siammahfuz",
+        "https://www.facebook.com/computerengineersiamkhan/",
+        "https://www.instagram.com/softwareengineersiamkhan/",
+        "https://www.youtube.com/@softwareengineersiamkhan",
+        "https://x.com/Siam75094165"
+      ],
+      "worksFor": [
+        {
+          "@type": "Organization",
+          "name": "Creative Brights Technology"
+        },
+        {
+          "@type": "Organization",
+          "name": "University of Florence"
+        }
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Florence"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "State University of Bangladesh"
+        }
+      ],
+      "knowsAbout": [
+        "Fault tolerance",
+        "Distributed systems",
+        "Wireless sensor networks",
+        "Software engineering",
+        "Laravel",
+        "Vue.js",
+        "UI/UX design",
+        "Photography"
+      ]
+    }
+  ]
+}</script>
+</head>
+<body data-page="blog">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="SIAM — home">
+      <span class="brand__mark" aria-hidden="true">S</span>
+      <span class="brand__text">
+        <span class="brand__name">SIAM</span>
+        <span class="brand__sub">Md. Mahfuzur Rahman Siam</span>
+      </span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary">
+      <a class="primary-nav__link" href="about.html" data-page="about">About</a><a class="primary-nav__link" href="ventures.html" data-page="ventures">Ventures</a><a class="primary-nav__link" href="projects.html" data-page="projects">Projects</a><a class="primary-nav__link" href="research.html" data-page="research">Research</a><a class="primary-nav__link" href="experience.html" data-page="experience">Experience</a><a class="primary-nav__link" href="portfolio.html" data-page="portfolio">Portfolio</a><a class="primary-nav__link" href="contact.html" data-page="contact">Contact</a>
+      <div class="nav-more" data-dropdown>
+        <button class="nav-more__button is-active" type="button" data-dropdown-toggle aria-expanded="false" aria-controls="more-menu">
+          More <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav-more__menu" id="more-menu" data-dropdown-menu>
+          <a href="education.html" data-page="education">Education <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a><a href="awards.html" data-page="awards">Awards <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a><a href="certificates.html" data-page="certificates">Certificates <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a><a href="skills.html" data-page="skills">Skills <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a><a href="photography.html" data-page="photography">Photography <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a><a href="blog.html" data-page="blog" class="is-active" aria-current="page">Field Notes <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="header-actions">
+      <a class="cta cta--small" href="contact.html">Get in touch <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+      <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme" aria-pressed="false">
+        <span class="icon-sun"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
+        <span class="icon-moon"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></span>
+        <span class="visually-hidden">Toggle colour theme</span>
+      </button>
+      <button class="icon-button nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="nav-toggle__open"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+        <span class="nav-toggle__close"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobile-nav" data-mobile-nav aria-hidden="true">
+  <p class="mobile-nav__label">Menu</p>
+  <nav class="mobile-nav__primary" aria-label="Mobile primary">
+    <a href="about.html" data-page="about"><span>01</span>About</a><a href="ventures.html" data-page="ventures"><span>02</span>Ventures</a><a href="projects.html" data-page="projects"><span>03</span>Projects</a><a href="research.html" data-page="research"><span>04</span>Research</a><a href="experience.html" data-page="experience"><span>05</span>Experience</a><a href="portfolio.html" data-page="portfolio"><span>06</span>Portfolio</a><a href="contact.html" data-page="contact"><span>07</span>Contact</a>
+  </nav>
+  <p class="mobile-nav__label">More</p>
+  <div class="mobile-nav__secondary">
+    <a href="education.html" data-page="education">Education</a><a href="awards.html" data-page="awards">Awards</a><a href="certificates.html" data-page="certificates">Certificates</a><a href="skills.html" data-page="skills">Skills</a><a href="photography.html" data-page="photography">Photography</a><a href="blog.html" data-page="blog">Field Notes</a>
+  </div>
+  <div class="mobile-nav__footer">
+    <a class="cta cta--small" href="contact.html">Start a conversation <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+    <a class="arrow-link" href="mailto:ksiam3409@gmail.com">ksiam3409@gmail.com</a>
+    <div class="mobile-nav__social"><a href="https://www.linkedin.com/in/md-mahfuzur-rahman-siam/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM2.4 9.5h5.2V21H2.4zM9.6 9.5h5v1.6h.1c.7-1.2 2.2-2 3.9-2 4.2 0 5 2.5 5 5.8V21h-5.2v-5.1c0-1.2 0-2.8-1.9-2.8s-2.2 1.3-2.2 2.7V21H9.6z"/></svg></a><a href="https://github.com/siammahfuz" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)" title="GitHub"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.4 3.6 1 .1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.2 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg></a><a href="https://www.facebook.com/computerengineersiamkhan/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)" title="Facebook"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5 21v-7h2.4l.4-2.8h-2.8V9.4c0-.8.2-1.4 1.4-1.4h1.5V5.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2H8v2.8h2.5v7z"/></svg></a><a href="https://www.instagram.com/softwareengineersiamkhan/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)" title="Instagram"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg></a><a href="https://www.youtube.com/@softwareengineersiamkhan" target="_blank" rel="noopener noreferrer" aria-label="YouTube (opens in a new tab)" title="YouTube"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5A2.7 2.7 0 0 0 2.4 7.2 28 28 0 0 0 2 12a28 28 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12z"/></svg></a><a href="https://x.com/Siam75094165" target="_blank" rel="noopener noreferrer" aria-label="X (opens in a new tab)" title="X"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.5 3h3.2l-7 8 8.2 10h-6.4l-5-6.1-5.7 6.1H1.6l7.5-8.6L1.2 3h6.6l4.5 5.6L17.5 3zm-1.1 16.1h1.8L6.7 4.8H4.8l11.6 14.3z"/></svg></a><a href="mailto:ksiam3409@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a></div>
+  </div>
+</div>
+
+  <main id="main">
+    <noscript>
+      <div class="shell"><p class="no-js-message">JavaScript adds filtering, theme switching and preview dialogs. Every page, project link and contact route is still available without it.</p></div>
+    </noscript>
+    <section class="page-hero" aria-labelledby="page-title">
+  <div class="shell shell--wide">
+    <div class="page-hero__grid">
+      <div>
+        <nav class="page-hero__breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Field Notes</span>
+        </nav>
+        <h1 class="page-hero__title" id="page-title">Field<br><em>notes.</em></h1>
+      </div>
+      <div class="page-hero__aside">
+        <p>Short essays on research, engineering, design and the practice of building. Personal notes rather than peer-reviewed publications.</p>
+        <div class="page-hero__meta">
+          <span class="pill">5 notes</span>
+          <span class="pill">Personal essays</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="shell shell--wide">
+    <div class="section-head" data-reveal>
+      <div class="section-head__left">
+        <span class="eyebrow">Latest</span>
+        <h2 class="section-title">Thinking in<br>public, <em>carefully.</em></h2>
+      </div>
+      <div class="section-head__right">
+        <p>Notes are written to clarify a question, not to claim authority. Where a factual claim matters, the relevant research or project page is linked.</p>
+      </div>
+    </div>
+    <article class="insight-feature" data-reveal>
+  <div>
+    <div class="note-card__meta"><span>Research</span><span>18 November 2026</span></div>
+    <h2>Fault Tolerance Is a Design Philosophy</h2>
+    <p>A distributed system is a promise that many parts will behave like one. Fault tolerance is how that promise survives the moment when one part does not.</p>
+    <div class="note-card__footer">
+      <span class="note-card__read">4 min read</span>
+      <button class="note-card__arrow" type="button" data-insight-open="fault-tolerance-design-philosophy" aria-label="Read note: Fault Tolerance Is a Design Philosophy"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></button>
+    </div>
+  </div>
+  <div class="insight-feature__aside">
+    <span class="pill"><span class="dot"></span>Field note</span>
+    <p class="stack-note">A personal essay on research, engineering and design practice. Not a peer-reviewed publication.</p>
+    <button class="arrow-link" type="button" data-insight-open="fault-tolerance-design-philosophy">Read the note <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></button>
+  </div>
+</article>
+    <div class="note-grid"><article class="note-card" data-reveal style="--reveal-delay:0ms">
+  <div class="note-card__meta"><span>Engineering</span><span>3 min read</span></div>
+  <h3>What Research Teaches a Software Engineer</h3>
+  <p class="note-card__excerpt">Research habits compound in product work: define the problem, inspect prior art, expose assumptions, and evaluate what actually happened.</p>
+  <div class="note-card__footer">
+    <span class="note-card__read">6 October 2026</span>
+    <button class="note-card__arrow" type="button" data-insight-open="research-to-product" aria-label="Read note: What Research Teaches a Software Engineer"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></button>
+  </div>
+</article>
+<article class="note-card" data-reveal style="--reveal-delay:70ms">
+  <div class="note-card__meta"><span>Design</span><span>3 min read</span></div>
+  <h3>Design Is How Technology Becomes Human</h3>
+  <p class="note-card__excerpt">Design is not decoration layered on top of engineering. It is the interface where technical decisions become lived experience.</p>
+  <div class="note-card__footer">
+    <span class="note-card__read">22 August 2026</span>
+    <button class="note-card__arrow" type="button" data-insight-open="design-technology-human" aria-label="Read note: Design Is How Technology Becomes Human"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></button>
+  </div>
+</article>
+<article class="note-card" data-reveal style="--reveal-delay:140ms">
+  <div class="note-card__meta"><span>Ventures</span><span>4 min read</span></div>
+  <h3>Building Creative Brights: Notes on Entrepreneurship</h3>
+  <p class="note-card__excerpt">Creative Brights Technology brings engineering, design, and digital growth into one practice. The hardest part is keeping all three honest.</p>
+  <div class="note-card__footer">
+    <span class="note-card__read">10 July 2026</span>
+    <button class="note-card__arrow" type="button" data-insight-open="creative-brights-notes" aria-label="Read note: Building Creative Brights: Notes on Entrepreneurship"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></button>
+  </div>
+</article>
+<article class="note-card" data-reveal style="--reveal-delay:0ms">
+  <div class="note-card__meta"><span>Personal</span><span>3 min read</span></div>
+  <h3>Between Dhaka and Florence</h3>
+  <p class="note-card__excerpt">A new chapter of postgraduate study and research at the University of Florence, carried forward from a decade of learning in Bangladesh.</p>
+  <div class="note-card__footer">
+    <span class="note-card__read">14 June 2026</span>
+    <button class="note-card__arrow" type="button" data-insight-open="between-dhaka-and-florence" aria-label="Read note: Between Dhaka and Florence"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></button>
+  </div>
+</article></div>
+    <div class="page-note">
+      <span aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></span>
+      <span>Field notes are personal essays written for this site. They are not peer-reviewed publications, do not represent institutional positions, and do not invent awards, clients or research results.</span>
+    </div>
+  </div>
+</section>
+
+<script type="application/json" id="insights-data">[{"id":"fault-tolerance-design-philosophy","title":"Fault Tolerance Is a Design Philosophy","category":"Research","date":"2026-11-18","dateLabel":"18 November 2026","readTime":"4 min read","excerpt":"A distributed system is a promise that many parts will behave like one. Fault tolerance is how that promise survives the moment when one part does not.","body":["A distributed system is a promise that many parts will behave like one. Fault tolerance is how that promise survives the inevitable moment when one part does not.","My published research examines fault tolerance in real-life distributed systems, with a specific focus on wireless sensor networks. These networks operate in conditions that are rarely clean: nodes fail, communication breaks down, and the physical environment interferes. The question is not whether something will go wrong. The question is what the system does next.","That framing is useful well beyond WSNs. In software teams, fault tolerance shows up as graceful degradation, retries with limits, observability, clear ownership, and recovery plans that have actually been rehearsed. In organisations, it shows up as redundancy of knowledge and the ability to keep operating when a key person is unavailable.","I keep returning to three questions: What can fail? How will we know? How do we recover? A system that can answer those questions honestly is usually more trustworthy than one that simply claims to be reliable.","The research is technical, but the philosophy is general: design for the failure case, not just the demonstration case."],"featured":true,"pullQuote":"Design for the failure case, not just the demonstration case."},{"id":"research-to-product","title":"What Research Teaches a Software Engineer","category":"Engineering","date":"2026-10-06","dateLabel":"6 October 2026","readTime":"3 min read","excerpt":"Research habits compound in product work: define the problem, inspect prior art, expose assumptions, and evaluate what actually happened.","body":["Research and software engineering are often treated as separate worlds. In practice, the strongest engineering habits I have developed come directly from research practice.","The first is problem definition. A vague question produces a vague solution. Research forces you to state what you are investigating, for whom, and under what constraints. Product work benefits from the same discipline.","The second is prior art. Before building, it helps to know what has already been tried, what failed, and why. Literature review and competitive research are cousins.","The third is making assumptions visible. In research, an unstated assumption is a weakness. In engineering, it becomes a hidden dependency or a future incident.","The fourth is evaluation. It is easy to ship something and call it successful. It is harder to define what success means before you build it, then measure honestly.","None of this makes engineering slower. It makes the second iteration much faster."],"featured":true,"pullQuote":"A vague question produces a vague solution."},{"id":"design-technology-human","title":"Design Is How Technology Becomes Human","category":"Design","date":"2026-08-22","dateLabel":"22 August 2026","readTime":"3 min read","excerpt":"Design is not decoration layered on top of engineering. It is the interface where technical decisions become lived experience.","body":["Design is not decoration layered on top of engineering. It is the interface where technical decisions become lived experience.","A system can be technically correct and still fail the person using it. The failure might be unclear hierarchy, an unhelpful error message, a form that asks for the same information twice, or a page that looks calm but hides the next action.","My design practice draws from photography as much as from software: composition, contrast, timing, and restraint. A photograph works when the frame contains what matters and excludes what does not. An interface works the same way.","Good design also has to survive real content. It cannot depend on perfect copy, ideal data, or a demo that never meets an edge case. It needs rhythm, hierarchy, and language that still make sense when the situation is messy.","The goal is not to make technology look human. It is to make technology easier for humans to trust, understand, and use."],"featured":true,"pullQuote":"A photograph works when the frame contains what matters. An interface works the same way."},{"id":"creative-brights-notes","title":"Building Creative Brights: Notes on Entrepreneurship","category":"Ventures","date":"2026-07-10","dateLabel":"10 July 2026","readTime":"4 min read","excerpt":"Creative Brights Technology brings engineering, design, and digital growth into one practice. The hardest part is keeping all three honest.","body":["Creative Brights Technology began from a simple observation: digital work is most effective when engineering, design, and growth are not treated as separate handoffs.","A website is not just code. It is positioning, structure, content, interaction, performance, and measurement. When those decisions are made by disconnected teams, the result often looks fine and works poorly — or works technically and says nothing.","As Founder, MD & CEO, my role is to keep the practice joined up. That means caring about the architecture and the first sentence on the page. It means asking what the product is for before asking what technology it should use.","Entrepreneurship also makes research sharper. Constraints are real. Feedback is immediate. You learn which assumptions survive contact with a customer, a deadline, or a budget.","The company is still a work in progress, which is the honest way to describe any living practice. The standard is simple: build things that are useful, clear, and made with care."],"featured":true,"pullQuote":"Build things that are useful, clear, and made with care."},{"id":"between-dhaka-and-florence","title":"Between Dhaka and Florence","category":"Personal","date":"2026-06-14","dateLabel":"14 June 2026","readTime":"3 min read","excerpt":"A new chapter of postgraduate study and research at the University of Florence, carried forward from a decade of learning in Bangladesh.","body":["Moving into postgraduate study at the University of Florence is a new chapter in a path that began in Bangladesh.","The through-line has been curiosity about how systems work: computer systems, yes, but also systems of design, communication, and organisation. That curiosity led through a B.Sc. in Computer Science & Engineering at State University of Bangladesh, into software engineering and quality assurance, and now into research on distributed systems.","Florence brings a different rhythm. The work is more focused, the questions are longer, and the distance from familiar context makes assumptions easier to notice.","I am still building, still designing, and still making things. The location changes; the practice continues."],"featured":false,"pullQuote":"The location changes; the practice continues."}]</script>
+<dialog class="sheet" id="insight-modal" aria-labelledby="insight-modal-title">
+  <button class="sheet__close" type="button" data-modal-close aria-label="Close note"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  <div class="sheet__body">
+    <div class="sheet__eyebrow"><span data-insight-category></span><span data-insight-meta></span></div>
+    <h2 class="sheet__title" id="insight-modal-title" data-insight-title></h2>
+    <div class="sheet__text" data-insight-body></div>
+    <p class="sheet__note">Field notes are personal essays. They are not peer-reviewed publications and do not represent institutional positions.</p>
+  </div>
+</dialog>
+
+  </main>
+
+  <footer class="site-footer">
+  <div class="shell shell--wide">
+    <div class="footer-cta">
+      <div>
+        <span class="eyebrow footer-cta__eyebrow">Next chapter</span>
+        <h2>Let’s build something <em>useful.</em></h2>
+      </div>
+      <div class="footer-cta__actions">
+        <a class="cta" href="contact.html">Start a conversation <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+        <a class="cta cta--ghost" href="mailto:ksiam3409@gmail.com">Email directly</a>
+      </div>
+    </div>
+
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="SIAM — home">
+          <span class="brand__mark" aria-hidden="true">S</span>
+          <span class="brand__text">
+            <span class="brand__name">SIAM</span>
+            <span class="brand__sub">Md. Mahfuzur Rahman Siam</span>
+          </span>
+        </a>
+        <p>Research, software engineering, entrepreneurship and creative practice — documented honestly as the work develops.</p>
+        <div class="footer-social"><a href="https://www.linkedin.com/in/md-mahfuzur-rahman-siam/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM2.4 9.5h5.2V21H2.4zM9.6 9.5h5v1.6h.1c.7-1.2 2.2-2 3.9-2 4.2 0 5 2.5 5 5.8V21h-5.2v-5.1c0-1.2 0-2.8-1.9-2.8s-2.2 1.3-2.2 2.7V21H9.6z"/></svg></a><a href="https://github.com/siammahfuz" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)" title="GitHub"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.4 3.6 1 .1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.2 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg></a><a href="https://www.facebook.com/computerengineersiamkhan/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)" title="Facebook"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5 21v-7h2.4l.4-2.8h-2.8V9.4c0-.8.2-1.4 1.4-1.4h1.5V5.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2H8v2.8h2.5v7z"/></svg></a><a href="https://www.instagram.com/softwareengineersiamkhan/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)" title="Instagram"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg></a><a href="https://www.youtube.com/@softwareengineersiamkhan" target="_blank" rel="noopener noreferrer" aria-label="YouTube (opens in a new tab)" title="YouTube"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5A2.7 2.7 0 0 0 2.4 7.2 28 28 0 0 0 2 12a28 28 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12z"/></svg></a><a href="https://x.com/Siam75094165" target="_blank" rel="noopener noreferrer" aria-label="X (opens in a new tab)" title="X"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" focusable="false"><path d="M17.5 3h3.2l-7 8 8.2 10h-6.4l-5-6.1-5.7 6.1H1.6l7.5-8.6L1.2 3h6.6l4.5 5.6L17.5 3zm-1.1 16.1h1.8L6.7 4.8H4.8l11.6 14.3z"/></svg></a><a href="mailto:ksiam3409@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a></div>
+      </div>
+
+      <div class="footer-col">
+    <h3>Explore</h3>
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="ventures.html">Ventures</a><a href="projects.html">Projects</a><a href="research.html">Research</a><a href="blog.html">Field Notes</a>
+  </div>
+      <div class="footer-col">
+    <h3>Credentials</h3>
+    <a href="education.html">Education</a><a href="experience.html">Experience</a><a href="awards.html">Awards</a><a href="certificates.html">Certificates</a><a href="skills.html">Skills</a>
+  </div>
+      <div class="footer-col">
+    <h3>Creative</h3>
+    <a href="portfolio.html">Portfolio</a><a href="photography.html">Photography</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a>
+  </div>
+    </div>
+
+    <div class="footer-wordmark" aria-hidden="true">SIAM</div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Md. Mahfuzur Rahman Siam. All rights reserved.</span>
+      <div class="footer-bottom__links">
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="sitemap.xml">Sitemap</a>
+        <a href="https://github.com/siammahfuz/siammahfuz.github.io" target="_blank" rel="noopener noreferrer">Source</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" type="button" data-back-to-top aria-label="Back to top"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20V5"/><path d="m6 11 6-6 6 6"/></svg></button>
+
+  <script src="assets/vendor/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

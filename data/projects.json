@@ -1,0 +1,454 @@
+[
+  {
+    "id": "knockbee-course",
+    "title": "Knockbee Course Platform",
+    "subtitle": "Transform Your Future with Quality Education",
+    "category": "Web Applications",
+    "year": "Selected work",
+    "description": "An industry-focused online learning platform offering comprehensive courses designed to help learners develop professional skills and advance their careers.",
+    "longDescription": "Knockbee's course platform is an online learning destination built around industry-focused courses. It presents programmes, learning pathways, and enrolment information through a clear, conversion-oriented web experience. The course subdomain was not resolving when this portfolio was last rebuilt, so no live link is offered.",
+    "stack": [],
+    "stackNote": "Stack not published in the source portfolio.",
+    "image": "assets/img/projects/knockbee-course.svg",
+    "imageAlt": "Abstract cover artwork for the Knockbee course platform",
+    "live": "",
+    "repo": "",
+    "featured": true,
+    "type": "Case study",
+    "highlights": [
+      "Online course discovery",
+      "Industry-focused learning pathways",
+      "Professional skills development"
+    ]
+  },
+  {
+    "id": "brand-n-stitch",
+    "title": "Brand N Stitch",
+    "subtitle": "Global Reach, Local Expertise, Ethical Sourcing",
+    "category": "E-commerce",
+    "year": "Live",
+    "description": "A digital platform focused on global reach, local expertise, and ethical sourcing for apparel and related products.",
+    "longDescription": "Brand N Stitch is an apparel-focused digital platform that combines a global outlook with local sourcing expertise. The site communicates the brand's ethical sourcing position and presents its product story online.",
+    "stack": [],
+    "stackNote": "Stack not published in the source portfolio.",
+    "image": "assets/img/projects/brand-n-stitch.svg",
+    "imageAlt": "Abstract cover artwork for Brand N Stitch",
+    "live": "https://brandnstitch.com/",
+    "repo": "",
+    "featured": true,
+    "type": "Live platform",
+    "highlights": [
+      "Apparel and sourcing platform",
+      "Brand-led digital presence",
+      "Ethical sourcing narrative"
+    ]
+  },
+  {
+    "id": "knockbee-commerce",
+    "title": "Knockbee E-commerce",
+    "subtitle": "An online shopping experience",
+    "category": "E-commerce",
+    "year": "Live",
+    "description": "An e-commerce website designed to provide an online shopping experience with product browsing and digital commerce functionality.",
+    "longDescription": "Knockbee's e-commerce website supports product browsing and digital commerce. It is part of the wider Knockbee digital ecosystem alongside the company's course platform.",
+    "stack": [],
+    "stackNote": "Stack not published in the source portfolio.",
+    "image": "assets/img/projects/knockbee-commerce.svg",
+    "imageAlt": "Abstract cover artwork for Knockbee E-commerce",
+    "live": "https://knockbee.com/",
+    "repo": "",
+    "featured": false,
+    "type": "Live platform",
+    "highlights": [
+      "Product browsing",
+      "Digital commerce",
+      "Responsive shopping experience"
+    ]
+  },
+  {
+    "id": "professional-crm",
+    "title": "Professional CRM System",
+    "subtitle": "Leads, customers, pipelines, and business analytics",
+    "category": "Enterprise Systems",
+    "year": "2026",
+    "description": "A modern CRM system for managing leads, customers, contacts, sales pipelines, tasks, quotations, invoices, support tickets, employees, and business analytics through a secure, responsive dashboard.",
+    "longDescription": "A full business relationship management system built with Laravel, PHP, MySQL, Bootstrap 5, and JavaScript. It brings sales, support, finance, and people operations into a single administrative workspace.",
+    "stack": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Bootstrap 5",
+      "JavaScript"
+    ],
+    "image": "assets/img/projects/professional-crm.svg",
+    "imageAlt": "Abstract cover artwork for the Professional CRM System",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/Professional-CRM-System",
+    "featured": true,
+    "type": "Repository",
+    "highlights": [
+      "Lead and customer management",
+      "Sales pipelines and tasks",
+      "Quotations, invoices and support tickets",
+      "Business analytics dashboard"
+    ]
+  },
+  {
+    "id": "businesshub-saas",
+    "title": "BusinessHub SaaS System",
+    "subtitle": "One workspace for modern enterprise operations",
+    "category": "Enterprise Systems",
+    "year": "2026",
+    "description": "A cloud-based SaaS platform integrating CRM, project management, automated billing, and real-time analytics into a single dashboard.",
+    "longDescription": "BusinessHub is designed to reduce tool sprawl by combining customer relationships, projects, billing, and analytics in one cloud-based system. The focus is on collaboration and actionable operational insight.",
+    "stack": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Bootstrap",
+      "JavaScript"
+    ],
+    "stackNote": "Stack inferred from the repository's Laravel architecture and public metadata.",
+    "image": "assets/img/projects/businesshub.svg",
+    "imageAlt": "Abstract cover artwork for BusinessHub SaaS System",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/BusinessHub-SaaS-System",
+    "featured": true,
+    "type": "Repository",
+    "highlights": [
+      "CRM and project management",
+      "Automated billing",
+      "Real-time analytics",
+      "Unified operations dashboard"
+    ]
+  },
+  {
+    "id": "laravel-pos",
+    "title": "Laravel POS Management System",
+    "subtitle": "Sales, inventory, purchasing, and reporting",
+    "category": "Enterprise Systems",
+    "year": "2026",
+    "description": "A complete Point of Sale management system for sales, inventory, products, customers, suppliers, purchases, expenses, invoices, and business reports.",
+    "longDescription": "A centralized POS platform built with Laravel, PHP, MySQL, Bootstrap, and JavaScript. It covers the operational chain from inventory and purchasing through to sales, invoicing, and reporting.",
+    "stack": [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Bootstrap",
+      "JavaScript"
+    ],
+    "image": "assets/img/projects/laravel-pos.svg",
+    "imageAlt": "Abstract cover artwork for the Laravel POS Management System",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/laravel-pos-management-system",
+    "featured": true,
+    "type": "Repository",
+    "highlights": [
+      "Sales and inventory management",
+      "Customers, suppliers and purchases",
+      "Expenses and invoicing",
+      "Business reporting"
+    ]
+  },
+  {
+    "id": "creative-brights-website",
+    "title": "Creative Brights Technology Website",
+    "subtitle": "A software company's digital front door",
+    "category": "Web Applications",
+    "year": "2026",
+    "description": "The professional website for Creative Brights Technology, presenting custom website development, web applications, mobile apps, UI/UX design, eCommerce, Laravel and Vue.js development, SEO, and digital marketing.",
+    "longDescription": "A company website built around service clarity and brand credibility. It presents Creative Brights Technology's engineering and creative capabilities as one integrated offer.",
+    "stack": [
+      "Laravel",
+      "Vue.js",
+      "PHP",
+      "MySQL",
+      "Bootstrap"
+    ],
+    "stackNote": "Stack inferred from the repository name, description, and public metadata.",
+    "image": "assets/img/projects/creative-brights.svg",
+    "imageAlt": "Abstract cover artwork for the Creative Brights Technology website",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/Software-Company-Professional-website",
+    "featured": true,
+    "type": "Repository",
+    "highlights": [
+      "Company and service presentation",
+      "Software, design and growth offer",
+      "Laravel and Vue.js stack"
+    ]
+  },
+  {
+    "id": "subpcms",
+    "title": "SUB Programming Contest Management System",
+    "subtitle": "Official contest operations platform",
+    "category": "Web Applications",
+    "year": "Selected work",
+    "description": "A professional programming contest management system for SUB. The repository notes that it is an official project, so the full source is not public.",
+    "longDescription": "SUBPCMS is a contest management system created for a university programming community. Because it is an official project, only limited public information is available rather than the full source.",
+    "stack": [
+      "PHP",
+      "Web application"
+    ],
+    "image": "assets/img/projects/subpcms.svg",
+    "imageAlt": "Abstract cover artwork for SUBPCMS",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/SUBPCMS",
+    "featured": false,
+    "type": "Repository",
+    "highlights": [
+      "Programming contest management",
+      "Official university project",
+      "Limited public source"
+    ]
+  },
+  {
+    "id": "sub-library",
+    "title": "SUB Library Management System",
+    "subtitle": "Inventory, issues, returns, and member records",
+    "category": "Enterprise Systems",
+    "year": "Selected work",
+    "description": "A library management system that manages book inventory, issues, returns, and member records for students and staff.",
+    "longDescription": "Designed for university library operations, this system reduces manual work by centralizing inventory and lending records in a single interface.",
+    "stack": [
+      "Web application"
+    ],
+    "stackNote": "Stack not listed in the repository description.",
+    "image": "assets/img/projects/sub-library.svg",
+    "imageAlt": "Abstract cover artwork for the SUB Library Management System",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/Library-Management-System-for-SUB",
+    "featured": false,
+    "type": "Repository",
+    "highlights": [
+      "Book inventory",
+      "Issue and return tracking",
+      "Member records"
+    ]
+  },
+  {
+    "id": "sub-banking",
+    "title": "SUB Banking Application",
+    "subtitle": "Deposits, transfers, and savings",
+    "category": "Web Applications",
+    "year": "Selected work",
+    "description": "A banking application concept with deposit, transfer, and savings features in a modern interface.",
+    "longDescription": "SUBBanking is a banking application project focused on simplifying everyday money actions — depositing, transferring, and saving — through a clear, user-friendly experience.",
+    "stack": [
+      "Application"
+    ],
+    "stackNote": "Stack not listed in the repository description.",
+    "image": "assets/img/projects/sub-banking.svg",
+    "imageAlt": "Abstract cover artwork for the SUB Banking Application",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/SUBBAnking-Application",
+    "featured": false,
+    "type": "Repository",
+    "highlights": [
+      "Deposit and transfer flows",
+      "Savings features",
+      "Modern application interface"
+    ]
+  },
+  {
+    "id": "ecommerce-product-management",
+    "title": "E-commerce Product Management System",
+    "subtitle": "Products, categories, and many-to-many relationships",
+    "category": "E-commerce",
+    "year": "Selected work",
+    "description": "A modern product management app built with Laravel, Vue.js, and Tailwind CSS, with full CRUD and many-to-many category relationships.",
+    "longDescription": "A focused e-commerce administration project for managing products and categories. It demonstrates a clean Laravel and Vue.js architecture with a responsive Tailwind CSS interface.",
+    "stack": [
+      "Laravel",
+      "Vue.js",
+      "Tailwind CSS",
+      "MySQL"
+    ],
+    "image": "assets/img/projects/ecommerce-product-management.svg",
+    "imageAlt": "Abstract cover artwork for the E-commerce Product Management System",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/E-commerce-product-management-system",
+    "featured": false,
+    "type": "Repository",
+    "highlights": [
+      "Product CRUD",
+      "Category management",
+      "Many-to-many relationships",
+      "Responsive Tailwind interface"
+    ]
+  },
+  {
+    "id": "school-management",
+    "title": "School Management System",
+    "subtitle": "Academic and administrative operations",
+    "category": "Enterprise Systems",
+    "year": "Selected work",
+    "description": "A school management system covering student enrolment, attendance, class scheduling, exams, results, fees, teacher management, and role-based access.",
+    "longDescription": "A broad academic operations system designed to connect the administrative and teaching sides of a school in one platform.",
+    "stack": [
+      "Web application"
+    ],
+    "stackNote": "Stack not listed in the repository description.",
+    "image": "assets/img/projects/school-management.svg",
+    "imageAlt": "Abstract cover artwork for the School Management System",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/School-Management-System",
+    "featured": false,
+    "type": "Repository",
+    "highlights": [
+      "Student enrolment and attendance",
+      "Class scheduling and exams",
+      "Results and fee collection",
+      "Role-based access"
+    ]
+  },
+  {
+    "id": "hrm-system",
+    "title": "HRM System",
+    "subtitle": "People operations in one place",
+    "category": "Enterprise Systems",
+    "year": "Selected work",
+    "description": "A human resource management system for employee management, attendance, payroll, leave, recruitment, and performance monitoring.",
+    "longDescription": "A workforce operations platform designed to improve organisational efficiency through structured employee, payroll, leave, and performance workflows.",
+    "stack": [
+      "Web application"
+    ],
+    "stackNote": "Stack not listed in the repository description.",
+    "image": "assets/img/projects/hrm.svg",
+    "imageAlt": "Abstract cover artwork for the HRM System",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/HRM-Human-Resource-Management-System",
+    "featured": false,
+    "type": "Repository",
+    "highlights": [
+      "Employee management",
+      "Attendance and payroll",
+      "Leave and recruitment",
+      "Performance monitoring"
+    ]
+  },
+  {
+    "id": "invoice-management",
+    "title": "Invoice Management System",
+    "subtitle": "Billing, payments, and financial tracking",
+    "category": "Enterprise Systems",
+    "year": "Selected work",
+    "description": "An invoice management system for invoice generation, customer management, payment status tracking, reports, secure authentication, and a responsive interface.",
+    "longDescription": "A finance operations project that simplifies billing and payment tracking through structured invoice workflows and reporting.",
+    "stack": [
+      "Web application"
+    ],
+    "stackNote": "Stack not listed in the repository description.",
+    "image": "assets/img/projects/invoice-management.svg",
+    "imageAlt": "Abstract cover artwork for the Invoice Management System",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/Invoice-Management-System",
+    "featured": false,
+    "type": "Repository",
+    "highlights": [
+      "Invoice generation",
+      "Customer management",
+      "Payment status tracking",
+      "Financial reports"
+    ]
+  },
+  {
+    "id": "django-ecommerce",
+    "title": "E-commerce Website in Django",
+    "subtitle": "A Python commerce build",
+    "category": "E-commerce",
+    "year": "Selected work",
+    "description": "An e-commerce platform built with Django for product, order, and user management, with an admin panel, checkout, and responsive design.",
+    "longDescription": "A Django-based commerce project focused on speed, security, and scalability. It includes an administrative layer for managing products and orders alongside a customer-facing shopping experience.",
+    "stack": [
+      "Python",
+      "Django",
+      "SQLite"
+    ],
+    "stackNote": "SQLite is the default Django development database; production configuration may differ.",
+    "image": "assets/img/projects/django-ecommerce.svg",
+    "imageAlt": "Abstract cover artwork for the Django E-commerce Website",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/e-commerce-website-in-django",
+    "featured": false,
+    "type": "Repository",
+    "highlights": [
+      "Product and order management",
+      "Admin panel",
+      "Checkout experience",
+      "Responsive design"
+    ]
+  },
+  {
+    "id": "research-writing-toolkit",
+    "title": "Research Paper Writing Toolkit",
+    "subtitle": "A practical resource for academic writers",
+    "category": "Research & Tools",
+    "year": "2026",
+    "description": "A curated collection of tools and guidance for writing research papers.",
+    "longDescription": "An open knowledge resource that gathers practical tools and guidance for researchers, students, and academic writers.",
+    "stack": [
+      "Documentation",
+      "Open resource"
+    ],
+    "image": "assets/img/projects/research-toolkit.svg",
+    "imageAlt": "Abstract cover artwork for the Research Paper Writing Toolkit",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/Best-research-paper-writing-tools",
+    "featured": true,
+    "type": "Repository",
+    "highlights": [
+      "Research writing resources",
+      "Tool curation",
+      "Open reference material"
+    ]
+  },
+  {
+    "id": "research-reviewer",
+    "title": "Research Paper Reviewer Results",
+    "subtitle": "Structured, objective manuscript evaluation",
+    "category": "Research & Tools",
+    "year": "2026",
+    "description": "A professional research paper review resource covering methodology, originality, clarity, structure, references, and academic contribution.",
+    "longDescription": "A repository of structured manuscript review material, focused on constructive, confidential, and scholarly evaluation of research work.",
+    "stack": [
+      "Documentation",
+      "Peer review"
+    ],
+    "image": "assets/img/projects/research-reviewer.svg",
+    "imageAlt": "Abstract cover artwork for Research Paper Reviewer Results",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/Professional-Research-Paper-Reviewer-s-Review-Result",
+    "featured": false,
+    "type": "Repository",
+    "highlights": [
+      "Methodology assessment",
+      "Originality and clarity review",
+      "Structured academic feedback"
+    ]
+  },
+  {
+    "id": "scopus-journals",
+    "title": "Best Scopus Indexed Journals",
+    "subtitle": "A discovery resource for researchers",
+    "category": "Research & Tools",
+    "year": "2026",
+    "description": "A curated resource listing Scopus-indexed journals for researchers.",
+    "longDescription": "An open reference resource that helps researchers identify Scopus-indexed journals and navigate publication options.",
+    "stack": [
+      "Documentation",
+      "Open resource"
+    ],
+    "image": "assets/img/projects/scopus-journals.svg",
+    "imageAlt": "Abstract cover artwork for Best Scopus Indexed Journals",
+    "live": "",
+    "repo": "https://github.com/siammahfuz/Best-Scopus-Indexed-Journals",
+    "featured": false,
+    "type": "Repository",
+    "highlights": [
+      "Journal discovery",
+      "Scopus-indexed listings",
+      "Open research resource"
+    ]
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "education": [
+    {
+      "id": "msc-florence",
+      "degree": "M.Sc. in Software: Science & Technology",
+      "institution": "University of Florence",
+      "location": "Florence, Italy",
+      "period": "2026 — Present",
+      "start": "2026",
+      "end": "",
+      "current": true,
+      "level": "Postgraduate",
+      "description": "Current postgraduate study in software science and technology."
+    },
+    {
+      "id": "bsc-sub",
+      "degree": "B.Sc. in Computer Science & Engineering",
+      "institution": "State University of Bangladesh",
+      "location": "Dhaka, Bangladesh",
+      "period": "2020 — 2024",
+      "start": "2020",
+      "end": "2024",
+      "current": false,
+      "level": "Undergraduate",
+      "description": "Undergraduate study in computer science and engineering."
+    },
+    {
+      "id": "hsc",
+      "degree": "Science Group",
+      "institution": "BAF Shaheen & MGC, Dhaka Education Board",
+      "location": "Dhaka, Bangladesh",
+      "period": "2017 — 2019",
+      "start": "2017",
+      "end": "2019",
+      "current": false,
+      "level": "Higher Secondary",
+      "description": "Higher secondary education in the science group."
+    },
+    {
+      "id": "ssc",
+      "degree": "Science Group",
+      "institution": "Hosnabad High School, Barishal Education Board",
+      "location": "Barishal, Bangladesh",
+      "period": "2012 — 2017",
+      "start": "2012",
+      "end": "2017",
+      "current": false,
+      "level": "Secondary",
+      "description": "Secondary education in the science group."
+    },
+    {
+      "id": "primary",
+      "degree": "Primary Education",
+      "institution": "117 No UHAA Govt Primary School",
+      "location": "Bangladesh",
+      "period": "2007 — 2011",
+      "start": "2007",
+      "end": "2011",
+      "current": false,
+      "level": "Primary",
+      "description": "Primary education."
+    }
+  ],
+  "scholarships": [
+    {
+      "title": "DSU Toscana Scholarship",
+      "issuer": "University of Florence, Tuscany, Italy",
+      "description": "DSU Toscana Scholarship recipient.",
+      "year": ""
+    },
+    {
+      "title": "60% Scholarship on Tuition Fees",
+      "issuer": "State University of Bangladesh",
+      "description": "60% tuition fee scholarship.",
+      "year": ""
+    },
+    {
+      "title": "Merit-Based Scholarship",
+      "issuer": "Mohammadpur Government College (MGC)",
+      "description": "Merit-based academic scholarship.",
+      "year": ""
+    },
+    {
+      "title": "Divisional Scholarship for HSC",
+      "issuer": "Dhaka Education Board, Bangladesh",
+      "description": "Divisional-level scholarship.",
+      "year": ""
+    },
+    {
+      "title": "Divisional Scholarship for SSC",
+      "issuer": "Barishal Education Board, Bangladesh",
+      "description": "Divisional-level scholarship.",
+      "year": ""
+    },
+    {
+      "title": "Divisional Scholarship for JSC",
+      "issuer": "Barishal Education Board, Bangladesh",
+      "description": "Divisional-level scholarship.",
+      "year": ""
+    },
+    {
+      "title": "Divisional Scholarship for PEC",
+      "issuer": "Bangladesh",
+      "description": "Divisional-level scholarship.",
+      "year": ""
+    }
+  ],
+  "note": "Education and scholarship entries are transcribed from the source portfolio. Dates and institution names are preserved as published there."
+}

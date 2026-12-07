@@ -1,0 +1,66 @@
+{
+  "intro": "A small selection from the personal archive — portraits, editorial images, and tonal studies. More visual work is shared on Instagram.",
+  "instagram": "https://www.instagram.com/softwareengineersiamkhan/",
+  "items": [
+    {
+      "id": "portrait-01",
+      "title": "Portrait Study",
+      "category": "Portrait",
+      "src": "assets/img/profile/siam-portrait.jpg",
+      "alt": "Portrait of Md. Mahfuzur Rahman Siam",
+      "treatment": "",
+      "caption": "Personal portrait from the source portfolio.",
+      "featured": true
+    },
+    {
+      "id": "archive-01",
+      "title": "Archive Image",
+      "category": "Archive",
+      "src": "assets/img/profile/siam-editorial.jpg",
+      "alt": "Personal archive image of Md. Mahfuzur Rahman Siam",
+      "treatment": "",
+      "caption": "Image from the personal archive used in the source portfolio.",
+      "featured": true
+    },
+    {
+      "id": "profile-01",
+      "title": "Profile Portrait",
+      "category": "Portrait",
+      "src": "assets/img/profile/siam-profile.jpg",
+      "alt": "Profile portrait of Md. Mahfuzur Rahman Siam",
+      "treatment": "",
+      "caption": "Public profile portrait.",
+      "featured": true
+    },
+    {
+      "id": "portrait-duotone",
+      "title": "Portrait / Duotone",
+      "category": "Treatments",
+      "src": "assets/img/profile/siam-portrait.jpg",
+      "alt": "Duotone treatment of a portrait of Md. Mahfuzur Rahman Siam",
+      "treatment": "duotone",
+      "caption": "Tonal study — duotone treatment.",
+      "featured": false
+    },
+    {
+      "id": "archive-mono",
+      "title": "Archive / Monochrome",
+      "category": "Treatments",
+      "src": "assets/img/profile/siam-editorial.jpg",
+      "alt": "Monochrome treatment of a personal archive image",
+      "treatment": "mono",
+      "caption": "Tonal study — monochrome treatment.",
+      "featured": false
+    },
+    {
+      "id": "profile-warm",
+      "title": "Profile / Warm Grade",
+      "category": "Treatments",
+      "src": "assets/img/profile/siam-profile.jpg",
+      "alt": "Warm-graded profile portrait of Md. Mahfuzur Rahman Siam",
+      "treatment": "warm",
+      "caption": "Tonal study — warm grade.",
+      "featured": false
+    }
+  ]
+}

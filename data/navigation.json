@@ -1,0 +1,154 @@
+{
+  "primary": [
+    {
+      "label": "About",
+      "href": "about.html",
+      "page": "about"
+    },
+    {
+      "label": "Ventures",
+      "href": "ventures.html",
+      "page": "ventures"
+    },
+    {
+      "label": "Projects",
+      "href": "projects.html",
+      "page": "projects"
+    },
+    {
+      "label": "Research",
+      "href": "research.html",
+      "page": "research"
+    },
+    {
+      "label": "Experience",
+      "href": "experience.html",
+      "page": "experience"
+    },
+    {
+      "label": "Portfolio",
+      "href": "portfolio.html",
+      "page": "portfolio"
+    },
+    {
+      "label": "Contact",
+      "href": "contact.html",
+      "page": "contact"
+    }
+  ],
+  "secondary": [
+    {
+      "label": "Education",
+      "href": "education.html",
+      "page": "education"
+    },
+    {
+      "label": "Awards",
+      "href": "awards.html",
+      "page": "awards"
+    },
+    {
+      "label": "Certificates",
+      "href": "certificates.html",
+      "page": "certificates"
+    },
+    {
+      "label": "Skills",
+      "href": "skills.html",
+      "page": "skills"
+    },
+    {
+      "label": "Photography",
+      "href": "photography.html",
+      "page": "photography"
+    },
+    {
+      "label": "Field Notes",
+      "href": "blog.html",
+      "page": "blog"
+    }
+  ],
+  "footer": {
+    "explore": [
+      {
+        "label": "Home",
+        "href": "index.html",
+        "page": "home"
+      },
+      {
+        "label": "About",
+        "href": "about.html",
+        "page": "about"
+      },
+      {
+        "label": "Ventures",
+        "href": "ventures.html",
+        "page": "ventures"
+      },
+      {
+        "label": "Projects",
+        "href": "projects.html",
+        "page": "projects"
+      },
+      {
+        "label": "Research",
+        "href": "research.html",
+        "page": "research"
+      },
+      {
+        "label": "Field Notes",
+        "href": "blog.html",
+        "page": "blog"
+      }
+    ],
+    "credentials": [
+      {
+        "label": "Education",
+        "href": "education.html",
+        "page": "education"
+      },
+      {
+        "label": "Experience",
+        "href": "experience.html",
+        "page": "experience"
+      },
+      {
+        "label": "Awards",
+        "href": "awards.html",
+        "page": "awards"
+      },
+      {
+        "label": "Certificates",
+        "href": "certificates.html",
+        "page": "certificates"
+      },
+      {
+        "label": "Skills",
+        "href": "skills.html",
+        "page": "skills"
+      }
+    ],
+    "creative": [
+      {
+        "label": "Portfolio",
+        "href": "portfolio.html",
+        "page": "portfolio"
+      },
+      {
+        "label": "Photography",
+        "href": "photography.html",
+        "page": "photography"
+      },
+      {
+        "label": "Contact",
+        "href": "contact.html",
+        "page": "contact"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "privacy-policy.html",
+        "page": "privacy"
+      }
+    ]
+  }
+}

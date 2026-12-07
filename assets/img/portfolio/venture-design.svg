@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Abstract cover artwork: Design Practice">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6ad74" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#94b8b4" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#121014" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="42%" r="75%">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.42"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="#121014"/>
+  <g stroke="#f5eee6" stroke-opacity="0.055" stroke-width="1"><line x1="50" y1="0" x2="50" y2="500"/><line x1="100" y1="0" x2="100" y2="500"/><line x1="150" y1="0" x2="150" y2="500"/><line x1="200" y1="0" x2="200" y2="500"/><line x1="250" y1="0" x2="250" y2="500"/><line x1="300" y1="0" x2="300" y2="500"/><line x1="350" y1="0" x2="350" y2="500"/><line x1="400" y1="0" x2="400" y2="500"/><line x1="450" y1="0" x2="450" y2="500"/><line x1="500" y1="0" x2="500" y2="500"/><line x1="550" y1="0" x2="550" y2="500"/><line x1="600" y1="0" x2="600" y2="500"/><line x1="650" y1="0" x2="650" y2="500"/><line x1="700" y1="0" x2="700" y2="500"/><line x1="750" y1="0" x2="750" y2="500"/><line x1="0" y1="50" x2="800" y2="50"/><line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="150" x2="800" y2="150"/><line x1="0" y1="200" x2="800" y2="200"/><line x1="0" y1="250" x2="800" y2="250"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="350" x2="800" y2="350"/><line x1="0" y1="400" x2="800" y2="400"/><line x1="0" y1="450" x2="800" y2="450"/></g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#f5eee6">
+    <text x="52" y="330" font-size="250" letter-spacing="-12" opacity="0.9">DESI</text>
+    <text x="52" y="330" font-size="250" letter-spacing="-12" fill="none" stroke="#e6ad74" stroke-opacity="0.5">DESI</text>
+    <rect x="72" y="350" width="301" height="2" fill="#e6ad74"/>
+    <text x="52" y="392" font-family="'Courier New', monospace" font-size="11" letter-spacing="4" fill="#5e5762">RESEARCH / ENGINEERING / DESIGN</text>
+  </g>
+  
+  <rect width="800" height="500" fill="url(#vignette)"/>
+  <rect width="800" height="500" filter="url(#grain)" opacity="0.6"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#f5eee6">
+    <text x="46" y="458" font-size="21" letter-spacing="1">Design Practice</text>
+  </g>
+  <g font-family="'Courier New', monospace" fill="#5e5762" font-size="10" letter-spacing="3">
+    <text x="46" y="476">SIAM — VENTURE-05</text>
+    <text x="754" y="476" text-anchor="end">ORIGINAL ARTWORK / 2026</text>
+  </g>
+  <rect x="26" y="26" width="748" height="448" fill="none" stroke="#5e5762" stroke-opacity="0.28"/>
+  
+</svg>

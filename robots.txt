@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://siammahfuz.github.io/sitemap.xml

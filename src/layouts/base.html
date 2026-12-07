@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="author" content="Md. Mahfuzur Rahman Siam">
+  <meta name="robots" content="{{ROBOTS}}">
+  <meta name="theme-color" content="#07090c">
+  <link rel="canonical" href="{{CANONICAL}}">
+
+  <meta property="og:type" content="{{OGTYPE}}">
+  <meta property="og:site_name" content="SIAM — Md. Mahfuzur Rahman Siam">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <meta property="og:image" content="{{OGIMAGE}}">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SIAM portfolio cover with a portrait of Md. Mahfuzur Rahman Siam">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{TITLE}}">
+  <meta name="twitter:description" content="{{DESCRIPTION}}">
+  <meta name="twitter:image" content="{{OGIMAGE}}">
+
+  <link rel="icon" href="assets/img/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/profile/siam-portrait.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <script>
+    (function () {
+      var theme = 'dark';
+      try {
+        theme = localStorage.getItem('siam-theme') ||
+          (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      } catch (error) {
+        theme = 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.classList.add('js');
+      window.__siamRevealTimer = window.setTimeout(function () {
+        document.documentElement.classList.add('reveal-fallback');
+      }, 4000);
+    }());
+  </script>
+  {{SCHEMA}}
+</head>
+<body data-page="{{ACTIVE}}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  {{HEADER}}
+
+  <main id="main">
+    <noscript>
+      <div class="shell"><p class="no-js-message">JavaScript adds filtering, theme switching and preview dialogs. Every page, project link and contact route is still available without it.</p></div>
+    </noscript>
+    {{BODY}}
+  </main>
+
+  {{FOOTER}}
+
+  <script src="assets/vendor/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

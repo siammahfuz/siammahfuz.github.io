@@ -1,0 +1,73 @@
+{
+  "featuredPublication": {
+    "id": "fault-tolerance-wsn",
+    "title": "Fault Tolerance in Real Life Distributed System with Wireless Sensor Network: An Overview",
+    "shortTitle": "Fault Tolerance in Distributed Systems with WSNs",
+    "authors": [
+      "Md. Mahfuzur Rahman Siam",
+      "Tarikat Ullah",
+      "Farzana Azad"
+    ],
+    "journal": "International Journal of Innovative Science and Research Technology (IJISRT)",
+    "volume": "11",
+    "issue": "9",
+    "issueLabel": "September 2026",
+    "year": "2026",
+    "publicationDate": "2026-09",
+    "type": "Journal article",
+    "doi": "10.38124/ijisrt/26sep129",
+    "doiUrl": "https://doi.org/10.38124/ijisrt/26sep129",
+    "url": "https://www.ijisrt.com/fault-tolerance-in-real-life-distributed-system-with-wireless-sensor-network-an-overview",
+    "researchGate": "https://www.researchgate.net/publication/414661882_Fault_Tolerance_in_Real_Life_Distributed_System_with_Wireless_Sensor_Network_An_Overview",
+    "semanticScholar": "https://www.semanticscholar.org/paper/Fault-Tolerance-in-Real-Life-Distributed-System-An-Siam-Ullah/96862abd2ef10e0b40a5436e2587723df8307283",
+    "googleScholar": "https://tinyurl.com/4at332ct",
+    "keywords": [
+      "WSN",
+      "Environmental Disturbances"
+    ],
+    "abstract": "This thesis delves into the critical domain of fault tolerance within real-life distributed systems, with a specific emphasis on wireless sensor networks (WSNs). As WSNs continue to proliferate in applications ranging from environmental monitoring to industrial automation, the susceptibility to faults and disruptions necessitates advanced fault tolerance strategies for ensuring system reliability. The primary objective of this research is to comprehensively explore, analyze, and propose effective fault tolerance mechanisms tailored to the unique characteristics and challenges posed by WSNs in practical scenarios. The investigation begins with an in-depth examination of the various types of faults that can afflict WSNs, including node failures, communication errors, and environmental disturbances. Building upon existing fault models, this research proposes novel?",
+    "abstractNote": "Published abstract excerpt via IJISRT.",
+    "citation": "Siam, M. M. R., Ullah, T., & Azad, F. (2026). Fault Tolerance in Real Life Distributed System with Wireless Sensor Network: An Overview. International Journal of Innovative Science and Research Technology, 11(9). https://doi.org/10.38124/ijisrt/26sep129",
+    "bibtex": "@article{siam2026faulttolerance,\n  title={Fault Tolerance in Real Life Distributed System with Wireless Sensor Network: An Overview},\n  author={Siam, Md. Mahfuzur Rahman and Ullah, Tarikat and Azad, Farzana},\n  journal={International Journal of Innovative Science and Research Technology},\n  volume={11},\n  number={9},\n  year={2026},\n  doi={10.38124/ijisrt/26sep129},\n  url={https://www.ijisrt.com/fault-tolerance-in-real-life-distributed-system-with-wireless-sensor-network-an-overview}\n}"
+  },
+  "interests": [
+    {
+      "title": "Fault tolerance",
+      "body": "Detection, recovery, and resilience strategies for systems that cannot afford to stop."
+    },
+    {
+      "title": "Distributed systems",
+      "body": "How independent components coordinate, fail, and recover in real-world environments."
+    },
+    {
+      "title": "Wireless sensor networks",
+      "body": "Node failures, communication errors, environmental disturbances, and energy-aware reliability."
+    },
+    {
+      "title": "AI / ML exploration",
+      "body": "Data-driven experimentation and applied machine learning workflows."
+    },
+    {
+      "title": "Cybersecurity",
+      "body": "Security fundamentals, ethical hacking, and cyber hygiene."
+    },
+    {
+      "title": "Human-centered systems",
+      "body": "The intersection of technical reliability and usable digital products."
+    }
+  ],
+  "workingNotes": [
+    {
+      "title": "Fault Tolerance in Real Life Distributed System with Wireless Sensor Network",
+      "description": "Research repository supporting the published IJISRT paper.",
+      "url": "https://github.com/siammahfuz/Research-paper-on-Fault-Tolerance-in-Real-Life-Distributed-System-with-Wireless-Sensor-Network",
+      "status": "Research repository"
+    },
+    {
+      "title": "Cyber Security and Ethical Hacking",
+      "description": "A research repository exploring threats, defence strategies, and ethical practice. The source portfolio does not list this as a peer-reviewed publication.",
+      "url": "https://github.com/siammahfuz/Cyber-Security-and-Ethical-hacking-",
+      "status": "Manuscript notes"
+    }
+  ]
+}

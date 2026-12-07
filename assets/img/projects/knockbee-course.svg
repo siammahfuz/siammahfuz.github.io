@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Abstract cover artwork: Knockbee Course">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8b06a" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#8fc7b6" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0a0d12" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="42%" r="75%">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.42"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="#0a0d12"/>
+  <g stroke="#f4f1ea" stroke-opacity="0.055" stroke-width="1"><line x1="50" y1="0" x2="50" y2="500"/><line x1="100" y1="0" x2="100" y2="500"/><line x1="150" y1="0" x2="150" y2="500"/><line x1="200" y1="0" x2="200" y2="500"/><line x1="250" y1="0" x2="250" y2="500"/><line x1="300" y1="0" x2="300" y2="500"/><line x1="350" y1="0" x2="350" y2="500"/><line x1="400" y1="0" x2="400" y2="500"/><line x1="450" y1="0" x2="450" y2="500"/><line x1="500" y1="0" x2="500" y2="500"/><line x1="550" y1="0" x2="550" y2="500"/><line x1="600" y1="0" x2="600" y2="500"/><line x1="650" y1="0" x2="650" y2="500"/><line x1="700" y1="0" x2="700" y2="500"/><line x1="750" y1="0" x2="750" y2="500"/><line x1="0" y1="50" x2="800" y2="50"/><line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="150" x2="800" y2="150"/><line x1="0" y1="200" x2="800" y2="200"/><line x1="0" y1="250" x2="800" y2="250"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="350" x2="800" y2="350"/><line x1="0" y1="400" x2="800" y2="400"/><line x1="0" y1="450" x2="800" y2="450"/></g>
+  <g fill="none" stroke-linecap="round"><circle cx="579" cy="256" r="40" stroke="#e8b06a" stroke-opacity="0.5" stroke-width="2"/><circle cx="579" cy="256" r="74" stroke="#f4f1ea" stroke-opacity="0.46499999999999997" stroke-width="1"/><circle cx="579" cy="256" r="108" stroke="#f4f1ea" stroke-opacity="0.43" stroke-width="1"/><circle cx="579" cy="256" r="142" stroke="#e8b06a" stroke-opacity="0.395" stroke-width="1"/><circle cx="579" cy="256" r="176" stroke="#f4f1ea" stroke-opacity="0.36" stroke-width="1"/><circle cx="579" cy="256" r="210" stroke="#f4f1ea" stroke-opacity="0.32499999999999996" stroke-width="1"/><circle cx="579" cy="256" r="244" stroke="#e8b06a" stroke-opacity="0.29" stroke-width="1"/><circle cx="579" cy="256" r="278" stroke="#f4f1ea" stroke-opacity="0.255" stroke-width="1"/><circle cx="579" cy="256" r="312" stroke="#f4f1ea" stroke-opacity="0.21999999999999997" stroke-width="1"/><circle cx="579" cy="256" r="7" fill="#e8b06a"/><path d="M 579 256 L 279 466" stroke="#8fc7b6" stroke-opacity="0.5" stroke-width="1"/></g>
+  
+  <rect width="800" height="500" fill="url(#vignette)"/>
+  <rect width="800" height="500" filter="url(#grain)" opacity="0.6"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#f4f1ea">
+    <text x="46" y="458" font-size="21" letter-spacing="1">Knockbee Course</text>
+  </g>
+  <g font-family="'Courier New', monospace" fill="#5f6268" font-size="10" letter-spacing="3">
+    <text x="46" y="476">SIAM — KNOCKBEE-01</text>
+    <text x="754" y="476" text-anchor="end">ORIGINAL ARTWORK / 2026</text>
+  </g>
+  <rect x="26" y="26" width="748" height="448" fill="none" stroke="#5f6268" stroke-opacity="0.28"/>
+  
+</svg>

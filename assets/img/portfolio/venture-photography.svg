@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Abstract cover artwork: Photography">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8b06a" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#8fc7b6" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0a0d12" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="42%" r="75%">
+      <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.42"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="#0a0d12"/>
+  <g stroke="#f4f1ea" stroke-opacity="0.055" stroke-width="1"><line x1="50" y1="0" x2="50" y2="500"/><line x1="100" y1="0" x2="100" y2="500"/><line x1="150" y1="0" x2="150" y2="500"/><line x1="200" y1="0" x2="200" y2="500"/><line x1="250" y1="0" x2="250" y2="500"/><line x1="300" y1="0" x2="300" y2="500"/><line x1="350" y1="0" x2="350" y2="500"/><line x1="400" y1="0" x2="400" y2="500"/><line x1="450" y1="0" x2="450" y2="500"/><line x1="500" y1="0" x2="500" y2="500"/><line x1="550" y1="0" x2="550" y2="500"/><line x1="600" y1="0" x2="600" y2="500"/><line x1="650" y1="0" x2="650" y2="500"/><line x1="700" y1="0" x2="700" y2="500"/><line x1="750" y1="0" x2="750" y2="500"/><line x1="0" y1="50" x2="800" y2="50"/><line x1="0" y1="100" x2="800" y2="100"/><line x1="0" y1="150" x2="800" y2="150"/><line x1="0" y1="200" x2="800" y2="200"/><line x1="0" y1="250" x2="800" y2="250"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="350" x2="800" y2="350"/><line x1="0" y1="400" x2="800" y2="400"/><line x1="0" y1="450" x2="800" y2="450"/></g>
+  <g fill="none" stroke-linecap="round"><path d="M 30 90 C 200 56, 340 124, 480 73 S 700 124, 770 90" stroke="#e8b06a" stroke-opacity="0.34" stroke-width="1.5"/><path d="M 30 108 C 200 81, 340 135, 480 94.5 S 700 135, 770 108" stroke="#f4f1ea" stroke-opacity="0.329" stroke-width="1"/><path d="M 30 126 C 200 92, 340 160, 480 109 S 700 160, 770 126" stroke="#f4f1ea" stroke-opacity="0.318" stroke-width="1"/><path d="M 30 144 C 200 108, 340 180, 480 126 S 700 180, 770 144" stroke="#f4f1ea" stroke-opacity="0.30700000000000005" stroke-width="1"/><path d="M 30 162 C 200 126, 340 198, 480 144 S 700 198, 770 162" stroke="#f4f1ea" stroke-opacity="0.29600000000000004" stroke-width="1"/><path d="M 30 180 C 200 159, 340 201, 480 169.5 S 700 201, 770 180" stroke="#e8b06a" stroke-opacity="0.28500000000000003" stroke-width="1.5"/><path d="M 30 198 C 200 154, 340 242, 480 176 S 700 242, 770 198" stroke="#f4f1ea" stroke-opacity="0.274" stroke-width="1"/><path d="M 30 216 C 200 187, 340 245, 480 201.5 S 700 245, 770 216" stroke="#f4f1ea" stroke-opacity="0.263" stroke-width="1"/><path d="M 30 234 C 200 196, 340 272, 480 215 S 700 272, 770 234" stroke="#f4f1ea" stroke-opacity="0.252" stroke-width="1"/><path d="M 30 252 C 200 232, 340 272, 480 242 S 700 272, 770 252" stroke="#f4f1ea" stroke-opacity="0.24100000000000005" stroke-width="1"/><path d="M 30 270 C 200 240, 340 300, 480 255 S 700 300, 770 270" stroke="#e8b06a" stroke-opacity="0.23000000000000004" stroke-width="1.5"/><path d="M 30 288 C 200 246, 340 330, 480 267 S 700 330, 770 288" stroke="#f4f1ea" stroke-opacity="0.21900000000000003" stroke-width="1"/><path d="M 30 306 C 200 263, 340 349, 480 284.5 S 700 349, 770 306" stroke="#f4f1ea" stroke-opacity="0.20800000000000002" stroke-width="1"/><path d="M 30 324 C 200 300, 340 348, 480 312 S 700 348, 770 324" stroke="#f4f1ea" stroke-opacity="0.19700000000000004" stroke-width="1"/><path d="M 30 342 C 200 311, 340 373, 480 326.5 S 700 373, 770 342" stroke="#f4f1ea" stroke-opacity="0.18600000000000003" stroke-width="1"/><path d="M 30 360 C 200 323, 340 397, 480 341.5 S 700 397, 770 360" stroke="#e8b06a" stroke-opacity="0.17500000000000004" stroke-width="1.5"/><path d="M 30 378 C 200 339, 340 417, 480 358.5 S 700 417, 770 378" stroke="#f4f1ea" stroke-opacity="0.16400000000000003" stroke-width="1"/><path d="M 30 396 C 200 362, 340 430, 480 379 S 700 430, 770 396" stroke="#f4f1ea" stroke-opacity="0.15300000000000002" stroke-width="1"/></g>
+  
+  <rect width="800" height="500" fill="url(#vignette)"/>
+  <rect width="800" height="500" filter="url(#grain)" opacity="0.6"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#f4f1ea">
+    <text x="46" y="458" font-size="21" letter-spacing="1">Photography</text>
+  </g>
+  <g font-family="'Courier New', monospace" fill="#5f6268" font-size="10" letter-spacing="3">
+    <text x="46" y="476">SIAM — VENTURE-06</text>
+    <text x="754" y="476" text-anchor="end">ORIGINAL ARTWORK / 2026</text>
+  </g>
+  <rect x="26" y="26" width="748" height="448" fill="none" stroke="#5f6268" stroke-opacity="0.28"/>
+  
+</svg>

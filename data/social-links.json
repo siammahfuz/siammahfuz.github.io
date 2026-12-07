@@ -1,0 +1,51 @@
+[
+  {
+    "label": "LinkedIn",
+    "handle": "md-mahfuzur-rahman-siam",
+    "url": "https://www.linkedin.com/in/md-mahfuzur-rahman-siam/",
+    "icon": "linkedin",
+    "primary": true
+  },
+  {
+    "label": "GitHub",
+    "handle": "siammahfuz",
+    "url": "https://github.com/siammahfuz",
+    "icon": "github",
+    "primary": true
+  },
+  {
+    "label": "Facebook",
+    "handle": "computerengineersiamkhan",
+    "url": "https://www.facebook.com/computerengineersiamkhan/",
+    "icon": "facebook",
+    "primary": true
+  },
+  {
+    "label": "Instagram",
+    "handle": "softwareengineersiamkhan",
+    "url": "https://www.instagram.com/softwareengineersiamkhan/",
+    "icon": "instagram",
+    "primary": true
+  },
+  {
+    "label": "YouTube",
+    "handle": "@softwareengineersiamkhan",
+    "url": "https://www.youtube.com/@softwareengineersiamkhan",
+    "icon": "youtube",
+    "primary": false
+  },
+  {
+    "label": "X",
+    "handle": "@Siam75094165",
+    "url": "https://x.com/Siam75094165",
+    "icon": "x",
+    "primary": false
+  },
+  {
+    "label": "Email",
+    "handle": "ksiam3409@gmail.com",
+    "url": "mailto:ksiam3409@gmail.com",
+    "icon": "mail",
+    "primary": false
+  }
+]

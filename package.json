@@ -1,0 +1,30 @@
+{
+  "name": "siam-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static portfolio for Md. Mahfuzur Rahman Siam — research, software engineering, ventures and creative practice.",
+  "homepage": "https://siammahfuz.github.io/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/siammahfuz/siammahfuz.github.io.git"
+  },
+  "scripts": {
+    "art": "node scripts/generate-art.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && node scripts/serve.mjs",
+    "preview": "npm run build && node scripts/serve.mjs --dir dist",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "portfolio",
+    "static-site",
+    "research",
+    "software-engineering",
+    "photography"
+  ],
+  "license": "UNLICENSED"
+}

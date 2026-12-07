@@ -1,0 +1,100 @@
+{
+  "name": "Md. Mahfuzur Rahman Siam",
+  "displayName": "Md. Mahfuzur Rahman Siam",
+  "brand": "SIAM",
+  "monogram": "S",
+  "roles": [
+    "Researcher",
+    "Software Engineer",
+    "Entrepreneur",
+    "Creative Professional"
+  ],
+  "headline": "Researcher | Software Engineer | Entrepreneur | Creative Professional",
+  "tagline": "Engineering Ideas. Building Technology. Creating Impact.",
+  "intro": "I work where research, software, and design meet — turning complex systems into useful, human-centered technology.",
+  "bio": [
+    "Md. Mahfuzur Rahman Siam is a researcher, software engineer, entrepreneur, and creative professional working across distributed systems, full-stack product development, and visual communication.",
+    "He is currently pursuing an M.Sc. in Software: Science & Technology at the University of Florence and serves as a Research Assistant there. His published research examines fault tolerance in real-life distributed systems, with a specific emphasis on wireless sensor networks (WSNs).",
+    "Alongside research, he is the Founder, MD & CEO of Creative Brights Technology. His professional experience includes software engineering, full-stack development, programming, software quality assurance, research and community support, and digital product work.",
+    "His creative practice spans UI/UX, graphic design, photography, digital marketing, and content creation — bringing the same curiosity for systems and structure to visual work.",
+    "This site is a living archive of his research, ventures, projects, and creative practice."
+  ],
+  "shortBio": "Researcher, software engineer, entrepreneur, and creative professional based between Dhaka and Florence. Founder of Creative Brights Technology. Published researcher in fault tolerance for wireless sensor networks.",
+  "location": "Dhaka, Bangladesh · Florence, Italy",
+  "address": "Dhanmondi, #1209, Dhaka, Bangladesh",
+  "email": "ksiam3409@gmail.com",
+  "phone": "+880 1308-806509",
+  "phoneHref": "+8801308806509",
+  "availability": "For research collaborations, software engineering, and creative work.",
+  "profileImage": "assets/img/profile/siam-portrait.jpg",
+  "portraitImage": "assets/img/profile/siam-portrait.jpg",
+  "editorialImage": "assets/img/profile/siam-editorial.jpg",
+  "profileAlt": "Portrait of Md. Mahfuzur Rahman Siam",
+  "stats": [
+    {
+      "label": "Current focus",
+      "value": "M.Sc. Software",
+      "detail": "University of Florence"
+    },
+    {
+      "label": "Research",
+      "value": "Published 2026",
+      "detail": "IJISRT · Fault tolerance in WSNs"
+    },
+    {
+      "label": "Venture",
+      "value": "Founder",
+      "detail": "Creative Brights Technology"
+    },
+    {
+      "label": "Creative practice",
+      "value": "Cross-disciplinary",
+      "detail": "Web, design, photography & digital"
+    }
+  ],
+  "principles": [
+    {
+      "title": "Research before assumption",
+      "body": "Start with evidence, then design the system around what is actually true."
+    },
+    {
+      "title": "Clarity is a feature",
+      "body": "The best interfaces and explanations reduce cognitive load instead of adding to it."
+    },
+    {
+      "title": "Build for resilience",
+      "body": "Systems, like people, need graceful ways to fail, recover, and keep moving."
+    },
+    {
+      "title": "Craft across disciplines",
+      "body": "Code, design, and storytelling are parts of the same product."
+    }
+  ],
+  "creativeBrights": {
+    "name": "Creative Brights Technology",
+    "role": "Founder, MD & CEO",
+    "since": "January 2024",
+    "description": "Creative Brights Technology is a professional software development company delivering innovative digital solutions, including custom website development, web applications, mobile apps, UI/UX design, eCommerce platforms, Laravel and Vue.js development, SEO, and digital marketing.",
+    "shortDescription": "A software development company building digital products across web, commerce, design, and growth.",
+    "services": [
+      "Custom website development",
+      "Web applications",
+      "Mobile apps",
+      "UI/UX design",
+      "eCommerce platforms",
+      "Laravel & Vue.js development",
+      "SEO",
+      "Digital marketing"
+    ],
+    "website": "https://github.com/siammahfuz/Software-Company-Professional-website",
+    "facebook": "https://www.facebook.com/creativebrightstechnology/"
+  },
+  "seo": {
+    "siteUrl": "https://siammahfuz.github.io/",
+    "siteName": "SIAM — Md. Mahfuzur Rahman Siam",
+    "defaultTitle": "SIAM — Md. Mahfuzur Rahman Siam | Researcher, Software Engineer & Entrepreneur",
+    "defaultDescription": "The official portfolio of Md. Mahfuzur Rahman Siam — researcher, software engineer, entrepreneur, and creative professional. Research, projects, ventures, and creative work.",
+    "ogImage": "assets/img/brand/og-cover.jpg",
+    "themeColor": "#07090c"
+  }
+}
