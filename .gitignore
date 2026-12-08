@@ -1,7 +1,8 @@
 # Local tooling and generated output
 node_modules/
 dist/
-qa-temp.mjs
+test-results/
+playwright-report/
 *.log
 .DS_Store
 Thumbs.db

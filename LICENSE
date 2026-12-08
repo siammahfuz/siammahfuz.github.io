@@ -1,0 +1,15 @@
+Copyright (c) 2026 Md. Mahfuzur Rahman Siam
+
+All rights reserved.
+
+This repository contains a personal portfolio website. The text, images,
+artwork, design and source code are made public for viewing and reference only.
+No permission is granted to copy, modify, redistribute, or reuse any part of
+this repository, including the portrait photographs, without prior written
+permission from the copyright holder.
+
+Third-party components remain under their own licenses:
+
+- Bootstrap 5.3.3 (MIT) — see assets/vendor/bootstrap.min.css and
+  assets/vendor/bootstrap.bundle.min.js.
+- Google Fonts are loaded at runtime under the SIL Open Font License.

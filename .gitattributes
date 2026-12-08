@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.ico binary
+*.woff2 binary
+
+# Archived and vendored code keeps its original formatting.
+legacy/** linguist-vendored
+legacy/** whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+assets/vendor/** linguist-vendored

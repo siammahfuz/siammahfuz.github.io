@@ -42,11 +42,11 @@ The site is designed to work in three places at once:
 
 - HTML5, CSS3, vanilla JavaScript (ES2019+)
 - Bootstrap 5.3.3, vendored in `assets/vendor/` (layout utilities only; custom design system in `assets/css/main.css`)
-- Node.js 18.17+ for the build, art generation and local preview
+- Node.js 20+ for the build, art generation and local preview
 - Google Fonts: Instrument Serif, Manrope, JetBrains Mono
 - GitHub Actions + GitHub Pages for deployment
 
-No npm runtime dependencies. `package.json` only exposes scripts.
+There are no runtime npm dependencies. Playwright is a development-only dependency used by `npm test`.
 
 ## Project structure
 
@@ -71,24 +71,34 @@ No npm runtime dependencies. `package.json` only exposes scripts.
 │   ├── check.mjs              Static integrity checks
 │   ├── generate-art.mjs       Deterministic SVG cover artwork
 │   └── serve.mjs              Local static preview server
+├── tests/qa.mjs               Browser QA (starts its own preview server)
 ├── dist/                      Clean production build (generated)
-├── legacy/                    Archived pre-rebuild source
-└── .github/workflows/deploy.yml
+├── legacy/                    Archived pre-rebuild site, including old assets
+├── LICENSE                    Proprietary notice
+└── .github/
+    ├── workflows/deploy.yml   Build + deploy to GitHub Pages
+    ├── workflows/ci.yml       Build + check on pull requests
+    └── dependabot.yml         Dependency update schedule
 ```
 
 ## Local development
 
-Requirements: Node.js 18.17 or newer.
+Requirements: Node.js 20 or newer.
 
 ```bash
+npm ci             # install the Playwright dev dependency (tests only)
 npm run build      # build all pages into the root and dist/
 npm run check      # verify JSON, links, assets and metadata
+npm run verify     # build + check
 npm run dev        # build, then serve the root at http://localhost:4173
 npm run preview    # build, then serve dist/ at http://localhost:4173
 npm run art        # regenerate the abstract SVG artwork
+npm test           # build, start a preview server, run the browser QA suite
 ```
 
-There are no dependencies to install for the normal build. If a package manager expects an install step, `npm install` is safe but not required.
+The normal build uses only Node.js built-ins, so `npm ci` is optional unless you want to run `npm test`. The test suite needs a Chromium browser: run `npx playwright install chromium` once, or set `PW_CHANNEL=chrome` to use an installed Google Chrome.
+
+The pull-request workflow runs `npm run build && npm run check`; the browser suite is run locally because it needs a browser binary.
 
 ### WAMP
 
@@ -140,8 +150,8 @@ Detailed instructions and troubleshooting: [`GITHUB_PAGES_DEPLOYMENT.md`](GITHUB
 
 ## Status
 
-Build, content and local verification are complete. See [`PROJECT_STATUS.md`](PROJECT_STATUS.md) for the verified checklist and known limitations.
+Build, content, local verification and the GitHub Pages deployment are complete. See [`PROJECT_STATUS.md`](PROJECT_STATUS.md) for the verified checklist and known limitations.
 
----
+## License
 
-© Md. Mahfuzur Rahman Siam. All rights reserved. Content and portraits may not be reused without permission.
+Copyright © Md. Mahfuzur Rahman Siam. All rights reserved. The content, portraits, artwork and code may not be reused without permission. See [`LICENSE`](LICENSE) for the full notice and third-party attributions.

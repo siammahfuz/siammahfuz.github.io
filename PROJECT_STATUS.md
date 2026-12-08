@@ -28,8 +28,8 @@
 | Documentation set | ✅ Complete |
 | Generated artwork | ✅ Complete (32 SVGs) |
 | Static integrity checks | ✅ Passing |
-| Browser QA (desktop + mobile) | ✅ Passing |
-| Deployed to production | ⏳ Pending push to `main` |
+| Browser QA (desktop + mobile) | ✅ Passing (`npm test`) |
+| Deployed to production | ✅ Live at <https://siammahfuz.github.io/> |
 
 ---
 
@@ -60,7 +60,7 @@ $ npm run check
 
 ### Browser QA
 
-Run against the local server with Playwright (Chromium, installed Chrome channel).
+`npm test` builds the site, starts the preview server on port 4173 (or reuses a running one), and runs `tests/qa.mjs` with Playwright. External font requests are stubbed so the suite is fast and offline-safe.
 
 | Check | Desktop 1440×900 | Mobile 390×844 |
 | --- | --- | --- |
@@ -82,6 +82,7 @@ Interaction checks:
 - ✅ Search with no match reveals the empty state
 - ✅ Project case-note dialog opens with populated fields and closes (from Home and Projects)
 - ✅ Field-note dialog opens from both Home and Field Notes
+- ✅ Live deployment reachable at <https://siammahfuz.github.io/> with the custom 404 page, sitemap and robots file
 - ✅ Certificate dialog opens with a valid LinkedIn credential link
 - ✅ Field-note dialog opens with multiple body paragraphs
 - ✅ Portfolio lightbox opens, advances, and closes on Escape
@@ -145,11 +146,9 @@ These are deliberate omissions, not unfinished work:
 
 ## 6. Next actions
 
-1. Review the built site locally (`npm run preview` and WAMP).
-2. Commit the rebuild and push to `main`.
-3. Confirm **Settings → Pages → Source = GitHub Actions**.
-4. Watch the Actions run and verify <https://siammahfuz.github.io/>.
-5. Keep `backup/pre-premium-rebuild` and `legacy/` until the live site has been reviewed.
+1. Review the live site: <https://siammahfuz.github.io/>.
+2. Keep `backup/pre-premium-rebuild` and `legacy/` until the live site has been reviewed.
+3. Edit content through `data/*.json`, then run `npm run verify` and push.
 
 ---
 
@@ -157,6 +156,7 @@ These are deliberate omissions, not unfinished work:
 
 | Date | Change |
 | --- | --- |
+| 8 Dec 2026 | Standardized the repository: archived the old site assets under `legacy/`, added `tests/qa.mjs` with `npm test`, Playwright dev dependency + lockfile, `.editorconfig`, `.gitattributes`, `.nvmrc`, `LICENSE`, PR CI workflow and Dependabot; aligned the research wording. |
 | 7 Dec 2026 | Full premium static rebuild: 16 pages, data layer, design system, generated artwork, QA, docs, CI deployment. |
 | 7 Dec 2026 | Final QA fixes: Home case-note and field-note dialogs wired to their data, 1200×630 Open Graph cover, offline Knockbee course link removed, whitespace cleaned. |
 | 18 Oct 2026 | Previous single-page portfolio (archived to `legacy/`). |

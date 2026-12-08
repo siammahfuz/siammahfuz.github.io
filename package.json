@@ -14,10 +14,15 @@
     "build": "node scripts/build.mjs",
     "dev": "npm run build && node scripts/serve.mjs",
     "preview": "npm run build && node scripts/serve.mjs --dir dist",
-    "check": "node scripts/check.mjs"
+    "check": "node scripts/check.mjs",
+    "verify": "npm run build && npm run check",
+    "test": "npm run build && node tests/qa.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
   },
   "engines": {
-    "node": ">=18.17"
+    "node": ">=20"
   },
   "keywords": [
     "portfolio",
