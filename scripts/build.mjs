@@ -588,7 +588,7 @@ function photographyItem(item, index) {
   const treatment = item.treatment ? ` treatment-${esc(item.treatment)}` : '';
   const search = `${item.title} ${item.category} ${item.caption}`.toLowerCase();
   return `<button class="gallery-item${treatment}" type="button" data-category="${esc(item.category)}" data-search="${esc(search)}" data-lightbox-src="${esc(item.src)}" data-lightbox-title="${esc(item.title)}" data-lightbox-caption="${esc(item.caption)}" data-lightbox-alt="${esc(item.alt)}"${reveal(index, 3)}>
-    <img src="${esc(item.src)}" alt="${esc(item.alt)}" width="464" height="529" loading="lazy" decoding="async">
+    <img src="${esc(item.src)}" alt="${esc(item.alt)}" width="${esc(item.width || 464)}" height="${esc(item.height || 529)}" loading="lazy" decoding="async">
     <span class="gallery-item__overlay">
       <span class="gallery-item__title">${esc(item.title)}</span>
       <span class="gallery-item__meta">${esc(item.category)}</span>

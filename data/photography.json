@@ -10,7 +10,9 @@
       "alt": "Portrait of Md. Mahfuzur Rahman Siam",
       "treatment": "",
       "caption": "Personal portrait from the source portfolio.",
-      "featured": true
+      "featured": true,
+      "width": 800,
+      "height": 800
     },
     {
       "id": "archive-01",
@@ -20,7 +22,9 @@
       "alt": "Personal archive image of Md. Mahfuzur Rahman Siam",
       "treatment": "",
       "caption": "Image from the personal archive used in the source portfolio.",
-      "featured": true
+      "featured": true,
+      "width": 464,
+      "height": 529
     },
     {
       "id": "profile-01",
@@ -30,7 +34,9 @@
       "alt": "Profile portrait of Md. Mahfuzur Rahman Siam",
       "treatment": "",
       "caption": "Public profile portrait.",
-      "featured": true
+      "featured": true,
+      "width": 460,
+      "height": 460
     },
     {
       "id": "portrait-duotone",
@@ -40,7 +46,9 @@
       "alt": "Duotone treatment of a portrait of Md. Mahfuzur Rahman Siam",
       "treatment": "duotone",
       "caption": "Tonal study — duotone treatment.",
-      "featured": false
+      "featured": false,
+      "width": 800,
+      "height": 800
     },
     {
       "id": "archive-mono",
@@ -50,7 +58,9 @@
       "alt": "Monochrome treatment of a personal archive image",
       "treatment": "mono",
       "caption": "Tonal study — monochrome treatment.",
-      "featured": false
+      "featured": false,
+      "width": 464,
+      "height": 529
     },
     {
       "id": "profile-warm",
@@ -60,7 +70,9 @@
       "alt": "Warm-graded profile portrait of Md. Mahfuzur Rahman Siam",
       "treatment": "warm",
       "caption": "Tonal study — warm grade.",
-      "featured": false
+      "featured": false,
+      "width": 460,
+      "height": 460
     }
   ]
 }

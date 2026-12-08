@@ -131,7 +131,7 @@ Run `npm run build && npm run check` after any content edit. See [`CONTENT_UPDAT
 ## Accuracy and media notes
 
 - Every project cover and visual study is **original abstract SVG artwork generated for this site**. None is presented as a product screenshot or client deliverable.
-- The photography page reuses the three real portrait images already published in the source portfolio and applies visible tonal treatments. No stock photography is used.
+- The photography page reuses the three real portrait images supplied in the source material and applies visible tonal treatments. No stock photography is used.
 - No résumé/CV file was present in the repository, so no download button is offered.
 - Awards, certificates, education, roles and the single testimonial are transcribed from the existing public portfolio and linked to their credential source where one exists.
 - Field Notes are clearly labelled personal essays, not peer-reviewed publications.

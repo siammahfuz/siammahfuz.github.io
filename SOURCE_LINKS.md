@@ -108,13 +108,21 @@ All award and certificate links point to LinkedIn certification overlays and may
 
 ---
 
-## 7. Design reference
+## 7. Portrait photograph
+
+The primary portrait (`assets/img/profile/siam-portrait.jpg`) is the current LinkedIn profile photo supplied by Siam. It was downloaded from the signed LinkedIn media URL and stored locally rather than hotlinked, because that URL expires. It was re-encoded to an 800×800 JPEG for the site. The other two portrait files come from the original portfolio repository.
+
+The Open Graph cover (`assets/img/brand/og-cover.jpg`) is regenerated from that portrait and original site artwork.
+
+---
+
+## 8. Design reference
 
 The layout was structurally inspired by editorial/venture portfolio patterns (including <https://investinmusk.com/>) but uses original layout, typography, colour tokens, components, copy and artwork. No template, CSS or image from that reference is included.
 
 ---
 
-## 8. What has no external source — and is therefore absent
+## 9. What has no external source — and is therefore absent
 
 | Item | Reason |
 | --- | --- |

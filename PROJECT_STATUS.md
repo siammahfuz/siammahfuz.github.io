@@ -157,6 +157,7 @@ These are deliberate omissions, not unfinished work:
 | Date | Change |
 | --- | --- |
 | 8 Dec 2026 | Standardized the repository: archived the old site assets under `legacy/`, added `tests/qa.mjs` with `npm test`, Playwright dev dependency + lockfile, `.editorconfig`, `.gitattributes`, `.nvmrc`, `LICENSE`, PR CI workflow and Dependabot; aligned the research wording. |
+| 8 Dec 2026 | Replaced the primary portrait with Siam's current LinkedIn profile photo (stored locally, 800×800 JPEG), updated image dimensions, and regenerated the Open Graph cover from the new portrait. |
 | 7 Dec 2026 | Full premium static rebuild: 16 pages, data layer, design system, generated artwork, QA, docs, CI deployment. |
 | 7 Dec 2026 | Final QA fixes: Home case-note and field-note dialogs wired to their data, 1200×630 Open Graph cover, offline Knockbee course link removed, whitespace cleaned. |
 | 18 Oct 2026 | Previous single-page portfolio (archived to `legacy/`). |
