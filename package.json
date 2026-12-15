@@ -19,7 +19,7 @@
     "test": "npm run build && node tests/qa.mjs"
   },
   "devDependencies": {
-    "playwright": "^1.65.2"
+    "playwright": "^1.66.0"
   },
   "engines": {
     "node": ">=20"
